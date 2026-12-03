@@ -1,11 +1,11 @@
 import type { ProductCatalog } from "../app/lib/types";
 
-/* Catalogs from "MP&E CATALOG", by product slug. PNG sheets were converted to one-page PDFs (sharpened, lossless);
-   photos in the multi-page PDFs were upscaled; every page has a faint MP&E logo watermark. */
+/* Catalogs from "MP&E CATALOG", by product slug. Every catalog is an A4 PDF with a faint MP&E logo watermark.
+   The single-sheet catalogs were rebuilt with vector text and tables (photos and drawings kept from the originals). */
 
 const c = (name: string): ProductCatalog => ({
-  pdfPath: `/catalogs/hd/${name}.pdf`,
-  coverImagePath: `/catalogs/hd/${name}-cover.webp`,
+  pdfPath: `/catalogs/a4/${name}.pdf`,
+  coverImagePath: `/catalogs/a4/${name}-cover.webp`,
 });
 
 const bearing6000 = [c("deep-groove-ball-bearing-6000"), c("deep-groove-ball-bearing-6200"), c("deep-groove-ball-bearing-6300")];
