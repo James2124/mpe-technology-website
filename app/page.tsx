@@ -11,13 +11,13 @@ const categories = [
   {
     number: "01",
     title: "Gear reducers",
-    copy: "SEW, Toyo, Torks.",
+    copy: "Meg, Pei Gong, Motovario, Varvel, Nord, Sumitomo, Siemens, SEW, Toyo, Torks.",
     href: "/products?category=Gear%20Reducers",
   },
   {
     number: "02",
     title: "Electric motors",
-    copy: "Elektra, Bavario, Hugemac.",
+    copy: "Teco, Eledelta, CMG, Electrim, Elprom, ABB, Siemens, Elektra, Bavario, Hugemac.",
     href: "/products?category=Motors",
   },
   {

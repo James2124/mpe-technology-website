@@ -44,15 +44,15 @@ const services = [
 const brands = [
   {
     category: "Electric motors",
-    names: ["Elektra", "Bavario", "Hugemac"],
+    names: ["Teco", "Eledelta", "CMG", "Electrim", "Elprom", "ABB", "Siemens", "Elektra", "Bavario", "Hugemac"],
   },
   {
     category: "Gear reducers",
-    names: ["SEW", "Toyo", "Torks"],
+    names: ["MEG", "Pei Gong", "Motovario", "Varvel", "Nord", "Sumitomo", "Siemens", "SEW", "Toyo", "Torks"],
   },
   {
     category: "Pumps",
-    names: ["Maro", "Shimge"],
+    names: ["Electra", "Lowara", "DAB", "Pedrollo", "BG Reich", "Maro", "Shimge"],
   },
   {
     category: "Bearings",
