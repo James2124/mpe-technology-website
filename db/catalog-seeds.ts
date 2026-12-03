@@ -131,4 +131,9 @@ export const catalogSeedBatches: CatalogSeedBatch[] = [
     id: "2026-12-product-catalogs-a4",
     setCatalogs: productCatalogs,
   },
+  {
+    // Catalog titles, so products sharing several catalogs (the 6000/6200/6300 bearings) can tell them apart.
+    id: "2026-12-catalog-titles",
+    setCatalogs: productCatalogs,
+  },
 ];

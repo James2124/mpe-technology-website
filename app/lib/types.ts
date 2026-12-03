@@ -1,6 +1,8 @@
 export type ProductCatalog = {
   pdfPath: string;
   coverImagePath: string;
+  /** Shown under the cover; products sharing several catalogs need it to tell them apart. */
+  title?: string;
 };
 
 export type Product = {

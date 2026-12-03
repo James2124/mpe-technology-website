@@ -106,7 +106,8 @@ export default async function ProductPage({
                 href={catalog.pdfPath}
                 download
               >
-                <img src={catalog.coverImagePath} alt={`${product.name} catalog ${index + 1}`} loading="lazy" decoding="async" />
+                <img src={catalog.coverImagePath} alt={catalog.title ?? `${product.name} catalog ${index + 1}`} loading="lazy" decoding="async" />
+                {catalog.title && <small>{catalog.title}</small>}
                 <span>Download catalog {index + 1} ↓</span>
               </a>
             ))}

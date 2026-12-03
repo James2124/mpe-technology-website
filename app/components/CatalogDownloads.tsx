@@ -28,7 +28,7 @@ export function CatalogDownloads({ products, slugs }: { products: Product[]; slu
         {[...entries.values()].map(({ catalog, names }) => (
           <a key={catalog.pdfPath} className="catalog-download-card" href={catalog.pdfPath} download>
             <img src={catalog.coverImagePath} alt={`${names.join(", ")} catalog`} loading="lazy" decoding="async" />
-            <small>{names.join(" · ")}</small>
+            <small>{catalog.title ?? names.join(" · ")}</small>
             <span>Download catalog ↓</span>
           </a>
         ))}
