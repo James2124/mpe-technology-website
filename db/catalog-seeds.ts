@@ -126,4 +126,9 @@ export const catalogSeedBatches: CatalogSeedBatch[] = [
       "oil-lubrication": { description: oilLubricationProducts[0].description },
     },
   },
+  {
+    // Uniform A4 catalogs (vector text and tables), under new paths so browsers don't reuse the old files.
+    id: "2026-12-product-catalogs-a4",
+    setCatalogs: productCatalogs,
+  },
 ];
