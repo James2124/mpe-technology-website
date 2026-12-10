@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime-DIIVkLiU.js";import{r as t}from"./framework~index~page~layout~page~app-route-handler-dispatch~page~page~page~page~page~page~p~mb1itjfc-DgRYp119.js";var n=e((e=>{e.prerender=t().prerender}));export{n as t};
