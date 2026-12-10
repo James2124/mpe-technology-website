@@ -12,7 +12,7 @@ export const defaultHomeShowcase: HomeShowcase = {
   cards: [
     { id: "agitator", title: "Agitator", imagePath: "/products/agitator/agitator.webp", href: "/agitator" },
     { id: "bearing", title: "Bearing", imagePath: "/products/bearing/skf-6000-series.webp", href: "/bearing" },
-    { id: "belting", title: "Belting", imagePath: "/products/belting/belt-image.webp", href: "/belting" },
+    { id: "belting", title: "Belting", imagePath: "/products/belting/bando-v-belt.webp", href: "/belting" },
     { id: "chain-sprocket", title: "Chain Sprocket", imagePath: "/products/chain-sprocket/chain-sprocket-transparent.webp", href: "/chain-sprocket" },
     { id: "conveyor-roller", title: "Conveyor Roller", imagePath: "/products/conveyor-roller/20240801_111732.webp", href: "/conveyor-roller" },
     { id: "conveyor-sprocket", title: "Conveyor Sprocket", imagePath: "/products/conveyor-sprocket/95e99121-6e03-4897-96da-8bedaecbe568.webp", href: "/conveyor-sprocket" },

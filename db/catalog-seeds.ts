@@ -136,4 +136,10 @@ export const catalogSeedBatches: CatalogSeedBatch[] = [
     id: "2026-12-catalog-titles",
     setCatalogs: productCatalogs,
   },
+  {
+    // New transparent Bando V-belt photo (new path so browsers don't reuse the old file) and the Megadyne photo in the gallery.
+    id: "2026-12-belting-photos",
+    replaceImages: { "/products/belting/belt-image.webp": "/products/belting/bando-v-belt.webp" },
+    setGalleries: galleriesBySlug(beltingProducts),
+  },
 ];
