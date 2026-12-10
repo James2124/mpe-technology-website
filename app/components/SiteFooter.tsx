@@ -27,14 +27,6 @@ export function SiteFooter() {
         <div>
           <strong>Product range</strong>
 
-          <a href="/products?category=Gear%20Reducers">
-            Gear reducers
-          </a>
-
-          <a href="/products?category=Motors">
-            Motors
-          </a>
-
           <a href="/ac-induction-motor">
             AC induction motor
           </a>
@@ -89,10 +81,6 @@ export function SiteFooter() {
 
           <a href="/blower-fan">
             Blower fan
-          </a>
-
-          <a href="/products?category=Couplings">
-            Couplings
           </a>
         </div>
 
