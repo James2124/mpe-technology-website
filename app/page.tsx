@@ -107,11 +107,11 @@ export default async function Home() {
             <p>Hydraulic part &amp; system: design and fabricate, supply, service and repair.</p>
             <b>Explore services ↗</b>
           </a>
-          <a className="category-card" href="/customize">
+          <a className="category-card" href="/services#previous-jobs">
             <span>02</span>
             <h3>Design &amp; Fabricate</h3>
             <p>Electrical automation control systems and metal processing &amp; engineering works.</p>
-            <b>Explore customization ↗</b>
+            <b>See previous jobs ↗</b>
           </a>
         </div>
       </section>

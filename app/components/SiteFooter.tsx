@@ -19,8 +19,7 @@ export function SiteFooter() {
 
           <a href="/">Home</a>
           <a href="/products">All products</a>
-          <a href="/services">Services &amp; repair</a>
-          <a href="/customize">Design &amp; fabricate</a>
+          <a href="/services">Services &amp; fabrication</a>
           <a href="/contact">Contact</a>
         </div>
 
