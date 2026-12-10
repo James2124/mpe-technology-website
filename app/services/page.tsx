@@ -4,10 +4,10 @@ import { SiteHeader } from "../components/SiteHeader";
 import { EnquiryForm } from "../components/EnquiryForm";
 
 export const metadata: Metadata = {
-  title: "Services & Repair | MP&E Technology Malaysia",
+  title: "Services, Repair & Fabrication | MP&E Technology Malaysia",
 
   description:
-    "MP&E Technology Works supplies electric motors, gear reducers, pumps, bearings and power transmission products, and provides hydraulic part and system design, fabrication, supply, service and repair.",
+    "MP&E Technology Works designs and fabricates hydraulic parts and systems, electrical automation control systems, and metal processing & engineering works, and supplies, services and repairs hydraulic parts and systems.",
 
   alternates: {
     canonical: "/services",
@@ -41,17 +41,19 @@ const services = [
   },
 ];
 
+const projectCount = 4;
+
 export default function ServicesPage() {
   return (
     <main>
       <SiteHeader />
       <section className="page-hero catalog-hero" data-reveal="up">
         <p className="eyebrow"><span /> SERVICES</p>
-        <h1>Supply, service &amp; repair.</h1>
+        <h1>Design, fabricate, service &amp; repair.</h1>
         <p>
-          We are a sales driven company. We depend on our valued customers to
-          drive our action, and on our suppliers to provide us with high
-          quality, reliable products, services and technical backup.
+          We design and fabricate hydraulic parts and systems, electrical
+          automation control systems, and metal processing &amp; engineering
+          works, and we supply, service and repair hydraulic parts and systems.
         </p>
       </section>
 
@@ -83,20 +85,57 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section className="contact-layout">
+      <section className="section project-section" id="previous-jobs">
+        <div className="section-heading" data-reveal="up">
+          <p className="eyebrow"><span /> OUR PREVIOUS JOBS</p>
+          <h2>
+            Before &amp;<br />
+            <em>after.</em>
+          </h2>
+          <p>
+            Metal processing &amp; engineering works from our previous jobs.
+          </p>
+        </div>
+        <div className="project-grid" data-reveal="stagger" data-reveal-delay="1">
+          {Array.from({ length: projectCount }, (_, index) => {
+            const job = index + 1;
+            return (
+              <article className="project-card" key={job}>
+                <div className="project-compare">
+                  <figure>
+                    <img src={`/projects/job-${job}-before.jpg`} alt={`Job ${job} before machining`} loading="lazy" decoding="async" />
+                    <figcaption className="tag-before">Before</figcaption>
+                  </figure>
+                  <span className="project-arrow" aria-hidden="true">→</span>
+                  <figure>
+                    <img src={`/projects/job-${job}-after.jpg`} alt={`Job ${job} after machining`} loading="lazy" decoding="async" />
+                    <figcaption className="tag-after">After</figcaption>
+                  </figure>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </section>
+
+      <section className="contact-layout" id="request">
         <div className="contact-intro" data-reveal="left">
-          <p className="eyebrow light"><span /> REPAIR &amp; SERVICING</p>
-          <h2>Tell us what<br />needs <em>fixing.</em></h2>
-          <p>Share the equipment type, brand, model or fault description. We&apos;ll get back to you with next steps.</p>
+          <p className="eyebrow light"><span /> REPAIR, SERVICING &amp; CUSTOM WORK</p>
+          <h2>Tell us what<br />you <em>need.</em></h2>
+          <p>
+            For a repair, share the equipment type, brand, model or fault. For
+            custom work, share your drawing, part reference, material or
+            quantity. We&apos;ll get back to you with next steps.
+          </p>
           <div className="contact-points">
             <div><span>01</span><strong>Roger Poon</strong><p>016-201 2201 (H/P &amp; WhatsApp)</p></div>
             <div><span>02</span><strong>Terry Poon</strong><p>012-361 2312 (H/P &amp; WhatsApp)</p></div>
           </div>
         </div>
         <div className="contact-form-wrap" data-reveal="right" data-reveal-delay="1">
-          <p className="form-kicker">REQUEST A SERVICE</p>
-          <h2>What needs repair?</h2>
-          <EnquiryForm enquiryType="repair" submitLabel="Send service request" />
+          <p className="form-kicker">SEND A REQUEST</p>
+          <h2>How can we help?</h2>
+          <EnquiryForm enquiryTypes={["repair", "customization"]} submitLabel="Send request" />
         </div>
       </section>
       <SiteFooter />

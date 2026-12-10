@@ -30,5 +30,5 @@ export const defaultHomeShowcase: HomeShowcase = {
 export const homeShowcaseLinkSuggestions = [
   "/ac-induction-motor", "/agitator", "/bearing", "/belting", "/blower-fan", "/chain-sprocket",
   "/conveyor-roller", "/conveyor-sprocket", "/coupling", "/gearbox", "/oil-lubrication",
-  "/pulley", "/roller-chain", "/water-pump", "/products", "/services", "/customize", "/contact",
+  "/pulley", "/roller-chain", "/water-pump", "/products", "/services", "/contact",
 ];

@@ -93,6 +93,4 @@ export const acMotorProducts: CreateProductInput[] = [
   ]),
 ];
 
-export function productSlug(name: string) {
-  return name.toLowerCase().trim().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-}
+export { productSlug } from "./info/types";
