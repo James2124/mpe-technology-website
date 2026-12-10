@@ -20,15 +20,15 @@
       "_rsc--FQfbbru.js"
     ]
   },
-  "_ProductInfoPage-DAwoRn0O.js": {
-    "file": "_next/static/ProductInfoPage-DAwoRn0O.js",
+  "_ProductInfoPage-B6X4aBWz.js": {
+    "file": "_next/static/ProductInfoPage-B6X4aBWz.js",
     "name": "ProductInfoPage",
     "imports": [
       "_CatalogDownloads-N865OduA.js",
       "_SiteHeader-DcnXNhWC.js",
-      "_water-pump-roa2Ed5b.js",
-      "_page-photos-DFgWSMof.js",
-      "_products-BJNnTO6f.js",
+      "_water-pump-CjAnxLk3.js",
+      "_page-photos-BEC6fJmR.js",
+      "_products-D5b0kEiC.js",
       "_framework~index~page~layout~loading~page~template~app-page-cache-render~app-page-cache~app-~kw9b1wbe-kmecx-60.js"
     ]
   },
@@ -44,12 +44,12 @@
     "file": "_next/static/ac-motor-products-CQ6o7l_6.js",
     "name": "ac-motor-products"
   },
-  "_admin-auth-SzpmqVr0.js": {
-    "file": "_next/static/admin-auth-SzpmqVr0.js",
+  "_admin-auth-DY8m8r_f.js": {
+    "file": "_next/static/admin-auth-DY8m8r_f.js",
     "name": "admin-auth",
     "imports": [
       "_basic-auth-B74sDz67.js",
-      "_products-BJNnTO6f.js",
+      "_products-D5b0kEiC.js",
       "_navigation.react-server-N1zPxc1p.js",
       "_headers-BnUoRiLd.js",
       "_navigation-errors-D2OwxysD.js"
@@ -59,27 +59,27 @@
     "file": "_next/static/als-registry-gxzH8yKA.js",
     "name": "als-registry"
   },
-  "_app-page-cache-finalizer-CZ09WX1H.js": {
-    "file": "_next/static/app-page-cache-finalizer-CZ09WX1H.js",
+  "_app-page-cache-finalizer-CfIolsVg.js": {
+    "file": "_next/static/app-page-cache-finalizer-CfIolsVg.js",
     "name": "app-page-cache-finalizer",
     "imports": [
-      "_instrumentation-DcDzdFqh.js",
+      "_instrumentation-b-xdrbUU.js",
       "_utils-CFJKN0vh.js",
-      "_cache-control-1jbz12gu.js",
-      "_text-stream-BgvN80XM.js",
+      "_cache-control-ccvCvK0-.js",
+      "_text-stream-C1VmBQG-.js",
       "_headers-CEImckhy.js"
     ]
   },
-  "_app-page-stream-CAoG15HJ.js": {
-    "file": "_next/static/app-page-stream-CAoG15HJ.js",
+  "_app-page-stream-DVzFxUk3.js": {
+    "file": "_next/static/app-page-stream-DVzFxUk3.js",
     "name": "app-page-stream",
     "imports": [
       "_rolldown-runtime-DIIVkLiU.js",
       "_framework~index~page~page~layout~loading~page~template~app-page-cache-render~app-page-cache~l772ulbr-MBtBZIh5.js",
-      "_cache-control-1jbz12gu.js",
-      "_text-stream-BgvN80XM.js",
+      "_cache-control-ccvCvK0-.js",
+      "_text-stream-C1VmBQG-.js",
       "_headers-CEImckhy.js",
-      "_implicit-tags-DFWdHeC3.js",
+      "_implicit-tags-C8usd_Pz.js",
       "_headers-BnUoRiLd.js",
       "_base-path-DoTXrg9A.js"
     ]
@@ -92,15 +92,15 @@
       "_record-DYQbu9WN.js"
     ]
   },
-  "_app-segment-config-DzgshkXu.js": {
-    "file": "_next/static/app-segment-config-DzgshkXu.js",
+  "_app-segment-config-D8RHpInh.js": {
+    "file": "_next/static/app-segment-config-D8RHpInh.js",
     "name": "app-segment-config",
     "imports": [
       "_rolldown-runtime-DIIVkLiU.js",
       "_rsc--FQfbbru.js",
       "_framework~index~page~page~layout~loading~page~template~app-page-cache-render~app-page-cache~l772ulbr-MBtBZIh5.js",
       "_utils-CFJKN0vh.js",
-      "_cache-control-1jbz12gu.js",
+      "_cache-control-ccvCvK0-.js",
       "_headers-CEImckhy.js",
       "_http-error-responses-sCQzXErh.js",
       "_headers-BnUoRiLd.js",
@@ -122,8 +122,8 @@
     "file": "_next/static/basic-auth-B74sDz67.js",
     "name": "basic-auth"
   },
-  "_cache-control-1jbz12gu.js": {
-    "file": "_next/static/cache-control-1jbz12gu.js",
+  "_cache-control-ccvCvK0-.js": {
+    "file": "_next/static/cache-control-ccvCvK0-.js",
     "name": "cache-control",
     "imports": [
       "_rolldown-runtime-DIIVkLiU.js",
@@ -135,11 +135,11 @@
       "_record-DYQbu9WN.js"
     ]
   },
-  "_catalog-form-DThBE4D3.js": {
-    "file": "_next/static/catalog-form-DThBE4D3.js",
+  "_catalog-form-mSy2p-_V.js": {
+    "file": "_next/static/catalog-form-mSy2p-_V.js",
     "name": "catalog-form",
     "imports": [
-      "_products-BJNnTO6f.js"
+      "_products-D5b0kEiC.js"
     ]
   },
   "_enquiry-types-Bb0WbmgI.js": {
@@ -200,42 +200,42 @@
       "_protocol-headers-e2CvBCXK.js"
     ]
   },
-  "_hero-products-Dy-hwwgU.js": {
-    "file": "_next/static/hero-products-Dy-hwwgU.js",
+  "_hero-products-DybiXK9N.js": {
+    "file": "_next/static/hero-products-DybiXK9N.js",
     "name": "hero-products",
     "imports": [
-      "_products-BJNnTO6f.js"
+      "_products-D5b0kEiC.js"
     ]
   },
-  "_home-showcase-defaults-BSUQ04f3.js": {
-    "file": "_next/static/home-showcase-defaults-BSUQ04f3.js",
+  "_home-showcase-defaults-B2akho91.js": {
+    "file": "_next/static/home-showcase-defaults-B2akho91.js",
     "name": "home-showcase-defaults"
   },
   "_http-error-responses-sCQzXErh.js": {
     "file": "_next/static/http-error-responses-sCQzXErh.js",
     "name": "http-error-responses"
   },
-  "_implicit-tags-DFWdHeC3.js": {
-    "file": "_next/static/implicit-tags-DFWdHeC3.js",
+  "_implicit-tags-C8usd_Pz.js": {
+    "file": "_next/static/implicit-tags-C8usd_Pz.js",
     "name": "implicit-tags",
     "imports": [
-      "_cache-control-1jbz12gu.js",
+      "_cache-control-ccvCvK0-.js",
       "_redirect-digest-DP4qOLVK.js"
     ]
   },
-  "_instrumentation-DcDzdFqh.js": {
-    "file": "_next/static/instrumentation-DcDzdFqh.js",
+  "_instrumentation-b-xdrbUU.js": {
+    "file": "_next/static/instrumentation-b-xdrbUU.js",
     "name": "instrumentation",
     "imports": [
       "_utils-CFJKN0vh.js",
-      "_cache-control-1jbz12gu.js"
+      "_cache-control-ccvCvK0-.js"
     ]
   },
-  "_isr-decision-B-aC96cK.js": {
-    "file": "_next/static/isr-decision-B-aC96cK.js",
+  "_isr-decision-CPwO89sx.js": {
+    "file": "_next/static/isr-decision-CPwO89sx.js",
     "name": "isr-decision",
     "imports": [
-      "_cache-control-1jbz12gu.js"
+      "_cache-control-ccvCvK0-.js"
     ]
   },
   "_metadata-routes-CuS2lIVY.js": {
@@ -261,12 +261,12 @@
       "_navigation-errors-D2OwxysD.js"
     ]
   },
-  "_page-photos-DFgWSMof.js": {
-    "file": "_next/static/page-photos-DFgWSMof.js",
+  "_page-photos-BEC6fJmR.js": {
+    "file": "_next/static/page-photos-BEC6fJmR.js",
     "name": "page-photos",
     "imports": [
-      "_water-pump-roa2Ed5b.js",
-      "_products-BJNnTO6f.js"
+      "_water-pump-CjAnxLk3.js",
+      "_products-D5b0kEiC.js"
     ]
   },
   "_parse-cookie-Tvy_5HD9.js": {
@@ -283,8 +283,8 @@
       "_als-registry-gxzH8yKA.js"
     ]
   },
-  "_products-BJNnTO6f.js": {
-    "file": "_next/static/products-BJNnTO6f.js",
+  "_products-D5b0kEiC.js": {
+    "file": "_next/static/products-D5b0kEiC.js",
     "name": "products",
     "dynamicImports": [
       "db/products.node.ts",
@@ -330,19 +330,19 @@
       "_framework~index~page~layout~page~app-route-handler-dispatch~page~page~page~page~page~page~p~mb1itjfc-DgRYp119.js"
     ]
   },
-  "_starter-products-B_XGxHP-.js": {
-    "file": "_next/static/starter-products-B_XGxHP-.js",
+  "_starter-products-099doccP.js": {
+    "file": "_next/static/starter-products-099doccP.js",
     "name": "starter-products",
     "imports": [
       "_ac-motor-products-CQ6o7l_6.js",
-      "_water-pump-roa2Ed5b.js"
+      "_water-pump-CjAnxLk3.js"
     ]
   },
-  "_text-stream-BgvN80XM.js": {
-    "file": "_next/static/text-stream-BgvN80XM.js",
+  "_text-stream-C1VmBQG-.js": {
+    "file": "_next/static/text-stream-C1VmBQG-.js",
     "name": "text-stream",
     "imports": [
-      "_cache-control-1jbz12gu.js",
+      "_cache-control-ccvCvK0-.js",
       "_headers-CEImckhy.js",
       "_headers-BnUoRiLd.js"
     ]
@@ -365,12 +365,12 @@
     "file": "_next/static/utils-CFJKN0vh.js",
     "name": "utils"
   },
-  "_water-pump-roa2Ed5b.js": {
-    "file": "_next/static/water-pump-roa2Ed5b.js",
+  "_water-pump-CjAnxLk3.js": {
+    "file": "_next/static/water-pump-CjAnxLk3.js",
     "name": "water-pump"
   },
   "app/ac-induction-motor/page.tsx": {
-    "file": "_next/static/page-BxgWPO8b.js",
+    "file": "_next/static/page-ByLzyTjo.js",
     "name": "page",
     "src": "app/ac-induction-motor/page.tsx",
     "isDynamicEntry": true,
@@ -378,157 +378,157 @@
       "_CatalogDownloads-N865OduA.js",
       "_SiteHeader-DcnXNhWC.js",
       "_ac-motor-products-CQ6o7l_6.js",
-      "_water-pump-roa2Ed5b.js",
-      "_page-photos-DFgWSMof.js",
-      "_products-BJNnTO6f.js",
+      "_water-pump-CjAnxLk3.js",
+      "_page-photos-BEC6fJmR.js",
+      "_products-D5b0kEiC.js",
       "_framework~index~page~layout~loading~page~template~app-page-cache-render~app-page-cache~app-~kw9b1wbe-kmecx-60.js"
     ]
   },
   "app/agitator/page.tsx": {
-    "file": "_next/static/page-86AbzdCV.js",
+    "file": "_next/static/page-DoK6c1o0.js",
     "name": "page",
     "src": "app/agitator/page.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_ProductInfoPage-DAwoRn0O.js",
-      "_water-pump-roa2Ed5b.js",
+      "_ProductInfoPage-B6X4aBWz.js",
+      "_water-pump-CjAnxLk3.js",
       "_framework~index~page~layout~loading~page~template~app-page-cache-render~app-page-cache~app-~kw9b1wbe-kmecx-60.js"
     ]
   },
   "app/api/enquiries/route.ts": {
-    "file": "_next/static/route-BLAXMVQ4.js",
+    "file": "_next/static/route-DkZFMikx.js",
     "name": "route",
     "src": "app/api/enquiries/route.ts",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-DIIVkLiU.js",
       "_enquiry-types-Bb0WbmgI.js",
-      "_products-BJNnTO6f.js"
+      "_products-D5b0kEiC.js"
     ]
   },
   "app/api/home-showcase/route.ts": {
-    "file": "_next/static/route-Bui6dfOS.js",
+    "file": "_next/static/route-Cox1bnwI.js",
     "name": "route",
     "src": "app/api/home-showcase/route.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_admin-auth-SzpmqVr0.js",
-      "_hero-products-Dy-hwwgU.js",
-      "_products-BJNnTO6f.js"
+      "_admin-auth-DY8m8r_f.js",
+      "_hero-products-DybiXK9N.js",
+      "_products-D5b0kEiC.js"
     ]
   },
   "app/api/page-photos/route.ts": {
-    "file": "_next/static/route-BiPufXkP.js",
+    "file": "_next/static/route-B8q59FLc.js",
     "name": "route",
     "src": "app/api/page-photos/route.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_admin-auth-SzpmqVr0.js",
-      "_page-photos-DFgWSMof.js",
-      "_products-BJNnTO6f.js"
+      "_admin-auth-DY8m8r_f.js",
+      "_page-photos-BEC6fJmR.js",
+      "_products-D5b0kEiC.js"
     ]
   },
   "app/api/product-files/[key]/route.ts": {
-    "file": "_next/static/route-DRo4fmwW.js",
+    "file": "_next/static/route-D3bFEP-W.js",
     "name": "route",
     "src": "app/api/product-files/[key]/route.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_products-BJNnTO6f.js"
+      "_products-D5b0kEiC.js"
     ]
   },
   "app/api/product-images/[key]/route.ts": {
-    "file": "_next/static/route-DywdaU3e.js",
+    "file": "_next/static/route-o0Aj8Dra.js",
     "name": "route",
     "src": "app/api/product-images/[key]/route.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_products-BJNnTO6f.js"
+      "_products-D5b0kEiC.js"
     ]
   },
   "app/api/products/[id]/order/route.ts": {
-    "file": "_next/static/route-CcqkzyPt.js",
+    "file": "_next/static/route-BgEjXhPx.js",
     "name": "route",
     "src": "app/api/products/[id]/order/route.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_admin-auth-SzpmqVr0.js",
-      "_products-BJNnTO6f.js"
+      "_admin-auth-DY8m8r_f.js",
+      "_products-D5b0kEiC.js"
     ]
   },
   "app/api/products/[id]/route.ts": {
-    "file": "_next/static/route-ALyvrHms.js",
+    "file": "_next/static/route-BEWz__dH.js",
     "name": "route",
     "src": "app/api/products/[id]/route.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_admin-auth-SzpmqVr0.js",
-      "_products-BJNnTO6f.js"
+      "_admin-auth-DY8m8r_f.js",
+      "_products-D5b0kEiC.js"
     ]
   },
   "app/api/products/[id]/update/route.ts": {
-    "file": "_next/static/route-BHPnADxD.js",
+    "file": "_next/static/route-CAX0U3BK.js",
     "name": "route",
     "src": "app/api/products/[id]/update/route.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_admin-auth-SzpmqVr0.js",
-      "_catalog-form-DThBE4D3.js",
-      "_products-BJNnTO6f.js"
+      "_admin-auth-DY8m8r_f.js",
+      "_catalog-form-mSy2p-_V.js",
+      "_products-D5b0kEiC.js"
     ]
   },
   "app/api/products/route.ts": {
-    "file": "_next/static/route-DkRX7w6X.js",
+    "file": "_next/static/route-DEnKKezs.js",
     "name": "route",
     "src": "app/api/products/route.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_admin-auth-SzpmqVr0.js",
-      "_catalog-form-DThBE4D3.js",
-      "_products-BJNnTO6f.js"
+      "_admin-auth-DY8m8r_f.js",
+      "_catalog-form-mSy2p-_V.js",
+      "_products-D5b0kEiC.js"
     ]
   },
   "app/bearing/page.tsx": {
-    "file": "_next/static/page-DyteJ3so.js",
+    "file": "_next/static/page-Dx-aYZk8.js",
     "name": "page",
     "src": "app/bearing/page.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_ProductInfoPage-DAwoRn0O.js",
-      "_water-pump-roa2Ed5b.js",
+      "_ProductInfoPage-B6X4aBWz.js",
+      "_water-pump-CjAnxLk3.js",
       "_framework~index~page~layout~loading~page~template~app-page-cache-render~app-page-cache~app-~kw9b1wbe-kmecx-60.js"
     ]
   },
   "app/belting/page.tsx": {
-    "file": "_next/static/page-B7e7AY_K.js",
+    "file": "_next/static/page-DDxQtjCU.js",
     "name": "page",
     "src": "app/belting/page.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_ProductInfoPage-DAwoRn0O.js",
-      "_water-pump-roa2Ed5b.js",
+      "_ProductInfoPage-B6X4aBWz.js",
+      "_water-pump-CjAnxLk3.js",
       "_framework~index~page~layout~loading~page~template~app-page-cache-render~app-page-cache~app-~kw9b1wbe-kmecx-60.js"
     ]
   },
   "app/blower-fan/page.tsx": {
-    "file": "_next/static/page-DKr99xL1.js",
+    "file": "_next/static/page-DAX8Fi09.js",
     "name": "page",
     "src": "app/blower-fan/page.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_ProductInfoPage-DAwoRn0O.js",
-      "_water-pump-roa2Ed5b.js",
+      "_ProductInfoPage-B6X4aBWz.js",
+      "_water-pump-CjAnxLk3.js",
       "_framework~index~page~layout~loading~page~template~app-page-cache-render~app-page-cache~app-~kw9b1wbe-kmecx-60.js"
     ]
   },
   "app/chain-sprocket/page.tsx": {
-    "file": "_next/static/page-By_gZsMr.js",
+    "file": "_next/static/page-BtWB23Bo.js",
     "name": "page",
     "src": "app/chain-sprocket/page.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_ProductInfoPage-DAwoRn0O.js",
-      "_water-pump-roa2Ed5b.js",
+      "_ProductInfoPage-B6X4aBWz.js",
+      "_water-pump-CjAnxLk3.js",
       "_framework~index~page~layout~loading~page~template~app-page-cache-render~app-page-cache~app-~kw9b1wbe-kmecx-60.js"
     ]
   },
@@ -544,35 +544,35 @@
     ]
   },
   "app/conveyor-roller/page.tsx": {
-    "file": "_next/static/page-DuHCP4YP.js",
+    "file": "_next/static/page-AwpMfgKS.js",
     "name": "page",
     "src": "app/conveyor-roller/page.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_ProductInfoPage-DAwoRn0O.js",
-      "_water-pump-roa2Ed5b.js",
+      "_ProductInfoPage-B6X4aBWz.js",
+      "_water-pump-CjAnxLk3.js",
       "_framework~index~page~layout~loading~page~template~app-page-cache-render~app-page-cache~app-~kw9b1wbe-kmecx-60.js"
     ]
   },
   "app/conveyor-sprocket/page.tsx": {
-    "file": "_next/static/page-Ds8MNgqi.js",
+    "file": "_next/static/page-CtTR3DIj.js",
     "name": "page",
     "src": "app/conveyor-sprocket/page.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_ProductInfoPage-DAwoRn0O.js",
-      "_water-pump-roa2Ed5b.js",
+      "_ProductInfoPage-B6X4aBWz.js",
+      "_water-pump-CjAnxLk3.js",
       "_framework~index~page~layout~loading~page~template~app-page-cache-render~app-page-cache~app-~kw9b1wbe-kmecx-60.js"
     ]
   },
   "app/coupling/page.tsx": {
-    "file": "_next/static/page-B1aSYmmE.js",
+    "file": "_next/static/page-DwYeWIli.js",
     "name": "page",
     "src": "app/coupling/page.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_ProductInfoPage-DAwoRn0O.js",
-      "_water-pump-roa2Ed5b.js",
+      "_ProductInfoPage-B6X4aBWz.js",
+      "_water-pump-CjAnxLk3.js",
       "_framework~index~page~layout~loading~page~template~app-page-cache-render~app-page-cache~app-~kw9b1wbe-kmecx-60.js"
     ]
   },
@@ -587,13 +587,13 @@
     ]
   },
   "app/gearbox/page.tsx": {
-    "file": "_next/static/page-Dz_zdEOy.js",
+    "file": "_next/static/page-D71YHvLm.js",
     "name": "page",
     "src": "app/gearbox/page.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_ProductInfoPage-DAwoRn0O.js",
-      "_water-pump-roa2Ed5b.js",
+      "_ProductInfoPage-B6X4aBWz.js",
+      "_water-pump-CjAnxLk3.js",
       "_framework~index~page~layout~loading~page~template~app-page-cache-render~app-page-cache~app-~kw9b1wbe-kmecx-60.js"
     ]
   },
@@ -607,92 +607,92 @@
     ]
   },
   "app/manage/edit/[id]/page.tsx": {
-    "file": "_next/static/page--EP94H3l.js",
+    "file": "_next/static/page-GmWMHZS8.js",
     "name": "page",
     "src": "app/manage/edit/[id]/page.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_admin-auth-SzpmqVr0.js",
+      "_admin-auth-DY8m8r_f.js",
       "_CatalogUploadFields-vG_I93We.js",
-      "_products-BJNnTO6f.js",
+      "_products-D5b0kEiC.js",
       "_framework~index~page~layout~loading~page~template~app-page-cache-render~app-page-cache~app-~kw9b1wbe-kmecx-60.js",
       "_navigation.react-server-N1zPxc1p.js",
       "_navigation-errors-D2OwxysD.js"
     ]
   },
   "app/manage/homepage/page.tsx": {
-    "file": "_next/static/page-BI60DAdD.js",
+    "file": "_next/static/page-D267X-rU.js",
     "name": "page",
     "src": "app/manage/homepage/page.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_admin-auth-SzpmqVr0.js",
+      "_admin-auth-DY8m8r_f.js",
       "_ConfirmButton-DiMGWGwh.js",
-      "_hero-products-Dy-hwwgU.js",
-      "_home-showcase-defaults-BSUQ04f3.js",
-      "_products-BJNnTO6f.js",
+      "_hero-products-DybiXK9N.js",
+      "_home-showcase-defaults-B2akho91.js",
+      "_products-D5b0kEiC.js",
       "_framework~index~page~layout~loading~page~template~app-page-cache-render~app-page-cache~app-~kw9b1wbe-kmecx-60.js"
     ]
   },
   "app/manage/page.tsx": {
-    "file": "_next/static/page-CXUZQy3p.js",
+    "file": "_next/static/page-aH5_dNFl.js",
     "name": "page",
     "src": "app/manage/page.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_admin-auth-SzpmqVr0.js",
+      "_admin-auth-DY8m8r_f.js",
       "_enquiry-types-Bb0WbmgI.js",
       "_CatalogUploadFields-vG_I93We.js",
-      "_products-BJNnTO6f.js",
+      "_products-D5b0kEiC.js",
       "_rsc--FQfbbru.js",
       "_framework~index~page~layout~loading~page~template~app-page-cache-render~app-page-cache~app-~kw9b1wbe-kmecx-60.js"
     ]
   },
   "app/manage/photos/page.tsx": {
-    "file": "_next/static/page-BjG91JAw.js",
+    "file": "_next/static/page-CDQ4xAlH.js",
     "name": "page",
     "src": "app/manage/photos/page.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_admin-auth-SzpmqVr0.js",
+      "_admin-auth-DY8m8r_f.js",
       "_ConfirmButton-DiMGWGwh.js",
-      "_page-photos-DFgWSMof.js",
+      "_page-photos-BEC6fJmR.js",
       "_framework~index~page~layout~loading~page~template~app-page-cache-render~app-page-cache~app-~kw9b1wbe-kmecx-60.js"
     ]
   },
   "app/oil-lubrication/page.tsx": {
-    "file": "_next/static/page-DWZJsmeI.js",
+    "file": "_next/static/page-Dk8rUl-J.js",
     "name": "page",
     "src": "app/oil-lubrication/page.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_ProductInfoPage-DAwoRn0O.js",
-      "_water-pump-roa2Ed5b.js",
+      "_ProductInfoPage-B6X4aBWz.js",
+      "_water-pump-CjAnxLk3.js",
       "_framework~index~page~layout~loading~page~template~app-page-cache-render~app-page-cache~app-~kw9b1wbe-kmecx-60.js"
     ]
   },
   "app/page.tsx": {
-    "file": "_next/static/page-mh92krFt.js",
+    "file": "_next/static/page-Ji6q6vbs.js",
     "name": "page",
     "src": "app/page.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_SiteHeader-DcnXNhWC.js",
-      "_hero-products-Dy-hwwgU.js",
-      "_products-BJNnTO6f.js",
+      "_hero-products-DybiXK9N.js",
+      "_products-D5b0kEiC.js",
       "_rsc--FQfbbru.js",
       "_framework~index~page~layout~loading~page~template~app-page-cache-render~app-page-cache~app-~kw9b1wbe-kmecx-60.js"
     ]
   },
   "app/products/[slug]/page.tsx": {
-    "file": "_next/static/page-D1JT3Ghp.js",
+    "file": "_next/static/page-BI_vjRWu.js",
     "name": "page",
     "src": "app/products/[slug]/page.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_SiteHeader-DcnXNhWC.js",
       "_url-CNLEpNcp.js",
-      "_products-BJNnTO6f.js",
+      "_products-D5b0kEiC.js",
       "_rsc--FQfbbru.js",
       "_framework~index~page~layout~loading~page~template~app-page-cache-render~app-page-cache~app-~kw9b1wbe-kmecx-60.js",
       "_navigation.react-server-N1zPxc1p.js",
@@ -700,36 +700,36 @@
     ]
   },
   "app/products/page.tsx": {
-    "file": "_next/static/page-jwIreHUK.js",
+    "file": "_next/static/page-Clw9MQDT.js",
     "name": "page",
     "src": "app/products/page.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_SiteHeader-DcnXNhWC.js",
-      "_products-BJNnTO6f.js",
+      "_products-D5b0kEiC.js",
       "_rsc--FQfbbru.js",
       "_framework~index~page~layout~loading~page~template~app-page-cache-render~app-page-cache~app-~kw9b1wbe-kmecx-60.js"
     ]
   },
   "app/pulley/page.tsx": {
-    "file": "_next/static/page-D5fCPNSX.js",
+    "file": "_next/static/page-CHm7d7Om.js",
     "name": "page",
     "src": "app/pulley/page.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_ProductInfoPage-DAwoRn0O.js",
-      "_water-pump-roa2Ed5b.js",
+      "_ProductInfoPage-B6X4aBWz.js",
+      "_water-pump-CjAnxLk3.js",
       "_framework~index~page~layout~loading~page~template~app-page-cache-render~app-page-cache~app-~kw9b1wbe-kmecx-60.js"
     ]
   },
   "app/roller-chain/page.tsx": {
-    "file": "_next/static/page-Da42fsoY.js",
+    "file": "_next/static/page-DjoJ1sIr.js",
     "name": "page",
     "src": "app/roller-chain/page.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_ProductInfoPage-DAwoRn0O.js",
-      "_water-pump-roa2Ed5b.js",
+      "_ProductInfoPage-B6X4aBWz.js",
+      "_water-pump-CjAnxLk3.js",
       "_framework~index~page~layout~loading~page~template~app-page-cache-render~app-page-cache~app-~kw9b1wbe-kmecx-60.js"
     ]
   },
@@ -754,63 +754,63 @@
     ]
   },
   "app/water-pump/page.tsx": {
-    "file": "_next/static/page-BoSumGqi.js",
+    "file": "_next/static/page-BGZQx-wf.js",
     "name": "page",
     "src": "app/water-pump/page.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_ProductInfoPage-DAwoRn0O.js",
-      "_water-pump-roa2Ed5b.js",
+      "_ProductInfoPage-B6X4aBWz.js",
+      "_water-pump-CjAnxLk3.js",
       "_framework~index~page~layout~loading~page~template~app-page-cache-render~app-page-cache~app-~kw9b1wbe-kmecx-60.js"
     ]
   },
   "db/products.cloudflare.ts": {
-    "file": "_next/static/products.cloudflare-CzAeaDUF.js",
+    "file": "_next/static/products.cloudflare-C7ba45un.js",
     "name": "products.cloudflare",
     "src": "db/products.cloudflare.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_home-showcase-defaults-BSUQ04f3.js",
-      "_starter-products-B_XGxHP-.js"
+      "_home-showcase-defaults-B2akho91.js",
+      "_starter-products-099doccP.js"
     ]
   },
   "db/products.node.ts": {
-    "file": "_next/static/products.node-CN79IZeB.js",
+    "file": "_next/static/products.node-D2g7xSPH.js",
     "name": "products.node",
     "src": "db/products.node.ts",
     "isDynamicEntry": true,
     "imports": [
       "_ac-motor-products-CQ6o7l_6.js",
-      "_home-showcase-defaults-BSUQ04f3.js",
-      "_water-pump-roa2Ed5b.js",
-      "_starter-products-B_XGxHP-.js"
+      "_home-showcase-defaults-B2akho91.js",
+      "_water-pump-CjAnxLk3.js",
+      "_starter-products-099doccP.js"
     ]
   },
   "node_modules/vinext/dist/server/app-page-cache-render.js": {
-    "file": "_next/static/app-page-cache-render-CDQ9LbiA.js",
+    "file": "_next/static/app-page-cache-render-sHpBwjc6.js",
     "name": "app-page-cache-render",
     "src": "node_modules/vinext/dist/server/app-page-cache-render.js",
     "isDynamicEntry": true,
     "imports": [
-      "_cache-control-1jbz12gu.js",
-      "_app-page-stream-CAoG15HJ.js",
-      "_text-stream-BgvN80XM.js",
-      "_implicit-tags-DFWdHeC3.js",
+      "_cache-control-ccvCvK0-.js",
+      "_app-page-stream-DVzFxUk3.js",
+      "_text-stream-C1VmBQG-.js",
+      "_implicit-tags-C8usd_Pz.js",
       "_headers-BnUoRiLd.js"
     ]
   },
   "node_modules/vinext/dist/server/app-page-cache.js": {
-    "file": "_next/static/app-page-cache-CsgOtKfN.js",
+    "file": "_next/static/app-page-cache-C19t_rc1.js",
     "name": "app-page-cache",
     "src": "node_modules/vinext/dist/server/app-page-cache.js",
     "isDynamicEntry": true,
     "imports": [
-      "_instrumentation-DcDzdFqh.js",
-      "_cache-control-1jbz12gu.js",
-      "_app-page-cache-finalizer-CZ09WX1H.js",
-      "_text-stream-BgvN80XM.js",
+      "_instrumentation-b-xdrbUU.js",
+      "_cache-control-ccvCvK0-.js",
+      "_app-page-cache-finalizer-CfIolsVg.js",
+      "_text-stream-C1VmBQG-.js",
       "_headers-CEImckhy.js",
-      "_isr-decision-B-aC96cK.js"
+      "_isr-decision-CPwO89sx.js"
     ]
   },
   "node_modules/vinext/dist/server/app-prerender-endpoints.js": {
@@ -824,18 +824,18 @@
     ]
   },
   "node_modules/vinext/dist/server/app-route-handler-dispatch.js": {
-    "file": "_next/static/app-route-handler-dispatch-BZ_eL3EG.js",
+    "file": "_next/static/app-route-handler-dispatch-EUjdoBxv.js",
     "name": "app-route-handler-dispatch",
     "src": "node_modules/vinext/dist/server/app-route-handler-dispatch.js",
     "isDynamicEntry": true,
     "imports": [
-      "_instrumentation-DcDzdFqh.js",
-      "_app-segment-config-DzgshkXu.js",
-      "_cache-control-1jbz12gu.js",
+      "_instrumentation-b-xdrbUU.js",
+      "_app-segment-config-D8RHpInh.js",
+      "_cache-control-ccvCvK0-.js",
       "node_modules/vinext/dist/server/app-static-generation.js",
       "_headers-CEImckhy.js",
-      "_implicit-tags-DFWdHeC3.js",
-      "_isr-decision-B-aC96cK.js",
+      "_implicit-tags-C8usd_Pz.js",
+      "_isr-decision-CPwO89sx.js",
       "_headers-BnUoRiLd.js",
       "_navigation-errors-D2OwxysD.js",
       "_root-params-CdIn7zIH.js",
@@ -881,23 +881,23 @@
       "_rolldown-runtime-DIIVkLiU.js",
       "_basic-auth-B74sDz67.js",
       "_url-CNLEpNcp.js",
-      "_products-BJNnTO6f.js",
+      "_products-D5b0kEiC.js",
       "_rsc--FQfbbru.js",
       "_framework~index-Dhi4Lgyk.js",
       "_framework~index~page~layout~loading~page~template~app-page-cache-render~app-page-cache~app-~kw9b1wbe-kmecx-60.js",
       "_framework~index~page~page~layout~loading~page~template~app-page-cache-render~app-page-cache~l772ulbr-MBtBZIh5.js",
-      "_instrumentation-DcDzdFqh.js",
+      "_instrumentation-b-xdrbUU.js",
       "_utils-CFJKN0vh.js",
-      "_app-segment-config-DzgshkXu.js",
+      "_app-segment-config-D8RHpInh.js",
       "_route-pattern-TCWggIye.js",
-      "_cache-control-1jbz12gu.js",
-      "_app-page-cache-finalizer-CZ09WX1H.js",
-      "_app-page-stream-CAoG15HJ.js",
-      "_text-stream-BgvN80XM.js",
+      "_cache-control-ccvCvK0-.js",
+      "_app-page-cache-finalizer-CfIolsVg.js",
+      "_app-page-stream-DVzFxUk3.js",
+      "_text-stream-C1VmBQG-.js",
       "_app-prerender-static-params-ClqHyJuH.js",
       "_headers-CEImckhy.js",
       "_http-error-responses-sCQzXErh.js",
-      "_implicit-tags-DFWdHeC3.js",
+      "_implicit-tags-C8usd_Pz.js",
       "_navigation.react-server-N1zPxc1p.js",
       "_headers-BnUoRiLd.js",
       "_als-registry-gxzH8yKA.js",
