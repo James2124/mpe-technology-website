@@ -32,8 +32,8 @@ export default async function Home() {
           </h1>
 
           <p className="hero-lede">
-            Electric motors, gear reducers, pumps, bearings and power
-            transmission products. A one stop shop for all industry.
+            Metal processing, power transmission and industrial supply. A one
+            stop shop for all industry.
           </p>
 
           <div className="hero-actions">
