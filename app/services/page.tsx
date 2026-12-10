@@ -41,33 +41,6 @@ const services = [
   },
 ];
 
-const brands = [
-  {
-    category: "Electric motors",
-    names: ["Teco", "Eledelta", "CMG", "Electrim", "Elprom", "ABB", "Siemens", "Elektra", "Bavario", "Hugemac"],
-  },
-  {
-    category: "Gear reducers",
-    names: ["MEG", "Pei Gong", "Motovario", "Varvel", "Nord", "Sumitomo", "Siemens", "SEW", "Toyo", "Torks"],
-  },
-  {
-    category: "Pumps",
-    names: ["Electra", "Lowara", "DAB", "Pedrollo", "BG Reich", "Maro", "Shimge"],
-  },
-  {
-    category: "Bearings",
-    names: ["FAG", "NTN", "FYH", "SKF", "KOYO", "ASAHI", "Timken"],
-  },
-  {
-    category: "Power transmission",
-    names: ["Pulley & belt", "Sprocket & chain", "Coupling"],
-  },
-  {
-    category: "Other products",
-    names: ["Tools", "Hardware", "Machinery"],
-  },
-];
-
 export default function ServicesPage() {
   return (
     <main>
@@ -108,28 +81,6 @@ export default function ServicesPage() {
             </article>
           ))}
         </div>
-      </section>
-
-      <section className="section brand-section">
-        <div className="section-heading" data-reveal="up">
-          <p className="eyebrow"><span /> PRODUCT SPECIALIST</p>
-          <h2>
-            Brands we<br />
-            <em>supply.</em>
-          </h2>
-        </div>
-        <dl className="brand-table" data-reveal="stagger" data-reveal-delay="1">
-          {brands.map((brand) => (
-            <div key={brand.category}>
-              <dt>{brand.category}</dt>
-              <dd>
-                {brand.names.map((name) => (
-                  <span key={name}>{name}</span>
-                ))}
-              </dd>
-            </div>
-          ))}
-        </dl>
       </section>
 
       <section className="contact-layout">
