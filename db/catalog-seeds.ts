@@ -292,7 +292,16 @@ export const catalogSeedBatches: CatalogSeedBatch[] = [
       "gsaf-helical-worm-geared-motor": { slug: "af-helical-worm-geared-motor", name: "AF Helical-Worm Geared Motor", subtitle: "Helical-Worm Geared Motor", specs: { Type: "Helical-Worm Geared Motor", Model: "AF.." } },
       "gsa-t-helical-worm-geared-motor": { slug: "a-t-helical-worm-geared-motor", name: "A/T Helical-Worm Geared Motor", subtitle: "Helical-Worm Geared Motor", specs: { Type: "Helical-Worm Geared Motor", Model: "A/T.." } },
     },
+  },  {
+    // Sharp manufacturer photos for three couplings (Miki Pulley CENTAFLEX element, Lovejoy nylon-sleeve and beam couplings).
+    id: "2026-12-coupling-photos-v3",
+    replaceImages: {
+      "/products/coupling/guardian-coupling-v2.webp": "/products/coupling/guardian-coupling-v3.webp",
+      "/products/coupling/lovejoy-centaflex-coupling-v2.webp": "/products/coupling/lovejoy-centaflex-coupling-v3.webp",
+      "/products/coupling/miniature-coupling-v2.webp": "/products/coupling/miniature-coupling-v3.webp",
+    },
   },
+
 
 
 
