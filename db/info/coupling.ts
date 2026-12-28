@@ -51,11 +51,11 @@ function coupling(name: string, imagePath: string, galleryImages: string[] = [])
 
 /* Product names are the original picture file names. */
 export const couplingProducts = [
-  coupling("Chain Coupling", "/products/coupling/chain-coupling.webp", galleries.chain),
-  coupling("FCL Coupling", "/products/coupling/fcl-coupling.webp", galleries.fcl),
+  coupling("Chain Coupling", "/products/coupling/chain-coupling-sharp.webp", galleries.chain),
+  coupling("FCL Coupling", "/products/coupling/fcl-coupling-sharp.webp", galleries.fcl),
   coupling("HRC Coupling", "/products/coupling/hrc-coupling.webp"),
   coupling("Jaw coupling", "/products/coupling/jaw-coupling.webp"),
-  coupling("Tyre Coupling", "/products/coupling/tyre-coupling.webp"),
+  coupling("Tyre Coupling", "/products/coupling/tyre-coupling-sharp.webp"),
 ];
 
 export const couplingRangeProducts = couplingRange.map((item) =>

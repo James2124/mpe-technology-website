@@ -300,7 +300,31 @@ export const catalogSeedBatches: CatalogSeedBatch[] = [
       "/products/coupling/lovejoy-centaflex-coupling-v2.webp": "/products/coupling/lovejoy-centaflex-coupling-v3.webp",
       "/products/coupling/miniature-coupling-v2.webp": "/products/coupling/miniature-coupling-v3.webp",
     },
+  },  {
+    // Small product photos (under 500px) upscaled with Real-ESRGAN so they stay sharp on product pages.
+    id: "2026-12-small-photos-sharp",
+    replaceImages: {
+      "/products/ac-motor/low-voltage-dc-brake-motor-v2.webp": "/products/ac-motor/low-voltage-dc-brake-motor-v2-sharp.webp",
+      "/products/ac-motor/low-voltage-single-speed-multi-speed-smoke-spill-fan-motor-v2.webp": "/products/ac-motor/low-voltage-single-speed-multi-speed-smoke-spill-fan-motor-v2-sharp.webp",
+      "/products/bearing/fag-ucf.webp": "/products/bearing/fag-ucf-sharp.webp",
+      "/products/bearing/ntn-6000-series.webp": "/products/bearing/ntn-6000-series-sharp.webp",
+      "/products/bearing/skf-6000-series.webp": "/products/bearing/skf-6000-series-sharp.webp",
+      "/products/bearing/skf-ucf.webp": "/products/bearing/skf-ucf-sharp.webp",
+      "/products/bearing/skf-uct.webp": "/products/bearing/skf-uct-sharp.webp",
+      "/products/belting/megadyne-v-belt.webp": "/products/belting/megadyne-v-belt-sharp.webp",
+      "/products/coupling/chain-coupling.webp": "/products/coupling/chain-coupling-sharp.webp",
+      "/products/coupling/fcl-coupling.webp": "/products/coupling/fcl-coupling-sharp.webp",
+      "/products/coupling/lovejoy-coupling-hd.webp": "/products/coupling/lovejoy-coupling-hd-sharp.webp",
+      "/products/coupling/lovejoy-s-flex-coupling-hd.webp": "/products/coupling/lovejoy-s-flex-coupling-hd-sharp.webp",
+      "/products/coupling/tyre-coupling.webp": "/products/coupling/tyre-coupling-sharp.webp",
+      "/products/gearbox/nmrv-worm-gear-v2.webp": "/products/gearbox/nmrv-worm-gear-v2-sharp.webp",
+      "/products/gearbox/parallel-shaft-geared-motors-v2.webp": "/products/gearbox/parallel-shaft-geared-motors-v2-sharp.webp",
+      "/products/gearbox/wpo-transparent.webp": "/products/gearbox/wpo-transparent-sharp.webp",
+      "/products/gearbox/wpx-transparent.webp": "/products/gearbox/wpx-transparent-sharp.webp",
+      "/products/pulley/vee-pulley-transparent.webp": "/products/pulley/vee-pulley-transparent-sharp.webp",
+    },
   },
+
 
 
 

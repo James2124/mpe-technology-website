@@ -57,7 +57,7 @@ const productGroups: InfoProductGroup[] = [
       logo: { src: "/bearing/ina-fag.png", alt: "INA FAG" },
       products: [
         bearing("FAG 6000 SERIES", "FAG", "6000 SERIES", "/products/bearing/fag-6000-series.webp"),
-        bearing("FAG UCF", "FAG", "UCF", "/products/bearing/fag-ucf.webp"),
+        bearing("FAG UCF", "FAG", "UCF", "/products/bearing/fag-ucf-sharp.webp"),
         bearing("FAG UCP", "FAG", "UCP", "/products/bearing/fag-ucp.webp"),
         bearing("FAG UCT", "FAG", "UCT", "/products/bearing/fag-uct.webp"),
       ],
@@ -82,7 +82,7 @@ const productGroups: InfoProductGroup[] = [
     title: "NTN",
       logo: { src: "/bearing/ntn-logo.png", alt: "NTN" },
       products: [
-        bearing("NTN 6000 SERIES", "NTN", "6000 SERIES", "/products/bearing/ntn-6000-series.webp"),
+        bearing("NTN 6000 SERIES", "NTN", "6000 SERIES", "/products/bearing/ntn-6000-series-sharp.webp"),
         bearing("NTN UCF", "NTN", "UCF", "/products/bearing/ntn-ucf.webp"),
         bearing("NTN UCP", "NTN", "UCP", "/products/bearing/ntn-ucp.webp"),
       ],
@@ -105,10 +105,10 @@ const productGroups: InfoProductGroup[] = [
     title: "SKF",
       logo: { src: "/bearing/skf.png", alt: "SKF" },
       products: [
-        bearing("SKF 6000 SERIES", "SKF", "6000 SERIES", "/products/bearing/skf-6000-series.webp"),
-        bearing("SKF UCF", "SKF", "UCF", "/products/bearing/skf-ucf.webp"),
+        bearing("SKF 6000 SERIES", "SKF", "6000 SERIES", "/products/bearing/skf-6000-series-sharp.webp"),
+        bearing("SKF UCF", "SKF", "UCF", "/products/bearing/skf-ucf-sharp.webp"),
         bearing("SKF UCP", "SKF", "UCP", "/products/bearing/skf-ucp.webp"),
-        bearing("SKF UCT", "SKF", "UCT", "/products/bearing/skf-uct.webp"),
+        bearing("SKF UCT", "SKF", "UCT", "/products/bearing/skf-uct-sharp.webp"),
       ],
       photos: [
         "/bearing/skf/20220319_114749.jpg",

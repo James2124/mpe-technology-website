@@ -23,7 +23,7 @@ export const beltingProducts = [
     specs: { Type: "Belting", Section: "A / B / C" },
     imagePath: "/products/belting/bando-v-belt.webp",
     galleryImages: [
-      "/products/belting/megadyne-v-belt.webp",
+      "/products/belting/megadyne-v-belt-sharp.webp",
       "/belting/description/v-belt.png",
       "/belting/description/belt-description.png",
       ...["/belting/support/20211103_144736.jpg", "/belting/support/20211103_145149.jpg", "/belting/support/20211103_155027.jpg"],

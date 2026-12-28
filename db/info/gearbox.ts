@@ -49,8 +49,8 @@ function gearbox(name: string, imagePath: string) {
 /* Product names are the original picture file names. */
 export const gearboxProducts = [
   gearbox("WPA", "/products/gearbox/wpa-transparent.webp"),
-  gearbox("WPO", "/products/gearbox/wpo-transparent.webp"),
-  gearbox("WPX", "/products/gearbox/wpx-transparent.webp"),
+  gearbox("WPO", "/products/gearbox/wpo-transparent-sharp.webp"),
+  gearbox("WPX", "/products/gearbox/wpx-transparent-sharp.webp"),
 ];
 
 const gearMotorDescription =
