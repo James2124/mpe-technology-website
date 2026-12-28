@@ -84,7 +84,6 @@ export const gearMotorRange: RangeItem[] = [
   { name: "Parallel Shaft Geared Motors", subtitle: "Gear Motor", imagePath: "/products/gearbox/parallel-shaft-geared-motors-v2-sharp.webp", specs: {"Performance": "0.12 ~ 200kW", "Torque Range": "110 ~ 100,000 Nm"} },
   { name: "Helical Gear With IEC Adaptor", subtitle: "Gear Motor", imagePath: "/products/gearbox/helical-gear-with-iec-adaptor-v2.webp" },
   { name: "NMRV Worm Gear", subtitle: "Gear Motor", imagePath: "/products/gearbox/nmrv-worm-gear-v2-sharp.webp" },
-  { name: "Worm Gear", subtitle: "Gear Motor", imagePath: "/products/gearbox/worm-gear-v2.webp" },
   { name: "Small Gear Motor", subtitle: "Gear Motor", imagePath: "/products/gearbox/small-gear-motor-v2.webp" },
 ];
 

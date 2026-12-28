@@ -330,4 +330,9 @@ export const catalogSeedBatches: CatalogSeedBatch[] = [
 
 
 
+  {
+    // Remove the duplicate Worm Gear product; WPA already represents this type.
+    id: "2026-12-remove-duplicate-worm-gear",
+    removeSlugs: ["worm-gear"],
+  },
 ];
