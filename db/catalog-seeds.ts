@@ -241,6 +241,21 @@ export const catalogSeedBatches: CatalogSeedBatch[] = [
       "/products/water-pump/wvsd-hd.webp": "/products/water-pump/wvsd-v2.webp",
       "/products/water-pump/wzb-hd.webp": "/products/water-pump/wzb-v2.webp",
     },
+  },  {
+    // Official Motovario (TECO group) photos for gear motors and electric motors.
+    id: "2026-12-motovario-photos",
+    replaceImages: {
+      "/products/ac-motor/aluminum-casing-ie1-ie2-ie3-low-voltage-squirrel-cage-induction-motor.webp": "/products/ac-motor/aluminum-casing-ie1-ie2-ie3-low-voltage-squirrel-cage-induction-motor-v2.webp",
+      "/products/ac-motor/cast-iron-ie1-ie2-ie3-low-voltage-squirrel-cage-induction-motor.webp": "/products/ac-motor/cast-iron-ie1-ie2-ie3-low-voltage-squirrel-cage-induction-motor-v2.webp",
+      "/products/gearbox/helical-bevel-geared-motors.webp": "/products/gearbox/helical-bevel-geared-motors-v2.webp",
+      "/products/gearbox/helical-gear-with-iec-adaptor.webp": "/products/gearbox/helical-gear-with-iec-adaptor-v2.webp",
+      "/products/gearbox/helical-inline-geared-motors.webp": "/products/gearbox/helical-inline-geared-motors-v2.webp",
+      "/products/ac-motor/low-voltage-dc-brake-motor.webp": "/products/ac-motor/low-voltage-dc-brake-motor-v2.webp",
+      "/products/ac-motor/low-voltage-single-speed-multi-speed-smoke-spill-fan-motor.webp": "/products/ac-motor/low-voltage-single-speed-multi-speed-smoke-spill-fan-motor-v2.webp",
+      "/products/gearbox/nmrv-worm-gear.webp": "/products/gearbox/nmrv-worm-gear-v2.webp",
+      "/products/gearbox/parallel-shaft-geared-motors.webp": "/products/gearbox/parallel-shaft-geared-motors-v2.webp",
+    },
   },
+
 
 ];
