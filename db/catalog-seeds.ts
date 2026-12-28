@@ -284,7 +284,16 @@ export const catalogSeedBatches: CatalogSeedBatch[] = [
       "/products/ac-motor/ie1-ie2-ie3-low-voltage-flameproof-motor.webp": "/products/ac-motor/ie1-ie2-ie3-low-voltage-flameproof-motor-v2.webp",
       "/products/ac-motor/low-voltage-long-shaft-cooling-tower-fan-motor.webp": "/products/ac-motor/low-voltage-long-shaft-cooling-tower-fan-motor-v2.webp",
     },
+  },  {
+    // Drop the "GS" prefix from the helical-worm geared motors.
+    id: "2026-12-helical-worm-no-gs",
+    updateProducts: {
+      "gs-helical-worm-geared-motor": { slug: "helical-worm-geared-motor", name: "Helical-Worm Geared Motor", subtitle: "Helical-Worm Geared Motor", specs: { Type: "Helical-Worm Geared Motor" } },
+      "gsaf-helical-worm-geared-motor": { slug: "af-helical-worm-geared-motor", name: "AF Helical-Worm Geared Motor", subtitle: "Helical-Worm Geared Motor", specs: { Type: "Helical-Worm Geared Motor", Model: "AF.." } },
+      "gsa-t-helical-worm-geared-motor": { slug: "a-t-helical-worm-geared-motor", name: "A/T Helical-Worm Geared Motor", subtitle: "Helical-Worm Geared Motor", specs: { Type: "Helical-Worm Geared Motor", Model: "A/T.." } },
+    },
   },
+
 
 
 

@@ -76,9 +76,9 @@ export const couplingRange: RangeItem[] = [
 ];
 
 export const gearMotorRange: RangeItem[] = [
-  { name: "GS Helical-Worm Geared Motor", subtitle: "GS Series Helical-Worm Geared Motor", imagePath: "/products/gearbox/gs-helical-worm-geared-motor-v2.webp", specs: {"Model": "GS.."} },
-  { name: "GSAF Helical-Worm Geared Motor", subtitle: "GS Series Helical-Worm Geared Motor", imagePath: "/products/gearbox/gsaf-helical-worm-geared-motor-v2.webp", specs: {"Model": "GSAF.."} },
-  { name: "GSA/T Helical-Worm Geared Motor", subtitle: "GS Series Helical-Worm Geared Motor", imagePath: "/products/gearbox/gsa-t-helical-worm-geared-motor-v2.webp", specs: {"Model": "GSA/T.."} },
+  { name: "Helical-Worm Geared Motor", subtitle: "Helical-Worm Geared Motor", imagePath: "/products/gearbox/gs-helical-worm-geared-motor-v2.webp", specs: {} },
+  { name: "AF Helical-Worm Geared Motor", subtitle: "Helical-Worm Geared Motor", imagePath: "/products/gearbox/gsaf-helical-worm-geared-motor-v2.webp", specs: {"Model": "AF.."} },
+  { name: "A/T Helical-Worm Geared Motor", subtitle: "Helical-Worm Geared Motor", imagePath: "/products/gearbox/gsa-t-helical-worm-geared-motor-v2.webp", specs: {"Model": "A/T.."} },
   { name: "Helical Inline Geared Motors", subtitle: "Gear Motor", imagePath: "/products/gearbox/helical-inline-geared-motors-v2.webp", specs: {"Performance": "0.12 ~ 160kW", "Torque Range": "10 ~ 26,000 Nm"} },
   { name: "Helical Bevel Geared Motors", subtitle: "Gear Motor", imagePath: "/products/gearbox/helical-bevel-geared-motors-v2.webp", specs: {"Performance": "0.12 ~ 200kW", "Torque Range": "180 ~ 50,000 Nm"} },
   { name: "Parallel Shaft Geared Motors", subtitle: "Gear Motor", imagePath: "/products/gearbox/parallel-shaft-geared-motors-v2.webp", specs: {"Performance": "0.12 ~ 200kW", "Torque Range": "110 ~ 100,000 Nm"} },
