@@ -1,4 +1,5 @@
-import { infoProduct, type ProductInfo } from "./types";
+import { infoProduct, rangeProduct, type ProductInfo } from "./types";
+import { couplingRange } from "../catalog-range";
 
 /* Text below is taken from "Coupling description.docx". */
 
@@ -57,11 +58,15 @@ export const couplingProducts = [
   coupling("Tyre Coupling", "/products/coupling/tyre-coupling.webp"),
 ];
 
+export const couplingRangeProducts = couplingRange.map((item) =>
+  rangeProduct(item, { category: "Couplings", description: `${description} ${mechanical}`, features: uses }),
+);
+
 export const couplingInfo: ProductInfo = {
   path: "/coupling",
   title: "Coupling",
   description,
-  productGroups: [{ products: couplingProducts, photos: [] }],
+  productGroups: [{ products: [...couplingProducts, ...couplingRangeProducts], photos: [] }],
   photoGroups: [
     { title: "Chain coupling", photos: galleries.chain },
     { title: "FCL", photos: galleries.fcl },

@@ -8,6 +8,7 @@ import {
   acMotorDescription,
   acMotorProducts,
   acMotorTitle,
+  electricMotorProducts,
   productSlug,
 } from "../../db/ac-motor-products";
 
@@ -36,13 +37,17 @@ export default async function AcInductionMotorPage() {
         <p>{acMotorDescription}</p>
       </section>
 
-      <section className="section acm-range">
+      {[
+        { title: "", items: acMotorProducts },
+        { title: "Electric Motor", items: electricMotorProducts },
+      ].map((group) => (
+      <section className="section acm-range" key={group.title || "ac"}>
         <div className="section-heading" data-reveal="up">
-          <p className="eyebrow"><span /> PRODUCT</p>
+          <p className="eyebrow"><span /> PRODUCT{group.title ? ` · ${group.title}` : ""}</p>
         </div>
 
         <div className="acm-range-grid" data-reveal="stagger" data-reveal-delay="1">
-          {acMotorProducts.map((product) => {
+          {group.items.map((product) => {
             const slug = productSlug(product.name);
             const href = liveSlugs.has(slug)
               ? `/products/${slug}`
@@ -59,6 +64,7 @@ export default async function AcInductionMotorPage() {
           })}
         </div>
       </section>
+      ))}
 
       <section className="section acm-anatomy">
         <figure className="acm-anatomy-figure" data-reveal="up">
@@ -71,7 +77,7 @@ export default async function AcInductionMotorPage() {
         </figure>
       </section>
 
-      <CatalogDownloads products={products} slugs={acMotorProducts.map((product) => productSlug(product.name))} />
+      <CatalogDownloads products={products} slugs={[...acMotorProducts, ...electricMotorProducts].map((product) => productSlug(product.name))} />
 
       {supportPhotos.length > 0 && (
       <section className="section acm-stock">

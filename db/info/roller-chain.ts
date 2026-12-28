@@ -1,4 +1,5 @@
-import { infoProduct, type ProductInfo } from "./types";
+import { infoProduct, rangeProduct, type ProductInfo } from "./types";
+import { chainRange } from "../catalog-range";
 
 /* Text below is taken from "Roller Chain.docx". */
 
@@ -18,13 +19,15 @@ export const rollerChainProducts = [
   }),
 ];
 
+export const chainRangeProducts = chainRange.map((item) => rangeProduct(item, { category: "Roller Chains", description, features: [] }));
+
 export const rollerChainInfo: ProductInfo = {
   path: "/roller-chain",
   title: "Roller Chain",
   description,
   productGroups: [
     {
-      products: rollerChainProducts,
+      products: [...rollerChainProducts, ...chainRangeProducts],
       photos: [
         "/roller-chain/support/20250312_162000.jpg",
         "/roller-chain/support/20250312_162558.jpg",

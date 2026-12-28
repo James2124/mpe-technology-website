@@ -1,4 +1,5 @@
-import { infoProduct, type ProductInfo } from "./types";
+import { infoProduct, rangeGroups, rangeProduct, type ProductInfo } from "./types";
+import { pumpRange } from "../catalog-range";
 
 /* Text below is taken from "Water Pump.docx". */
 
@@ -38,6 +39,8 @@ export const waterPumpProducts = [
   pump("Surface Pump", "/products/water-pump/surface-pump.webp", ["/products/water-pump/surface-pump-2.webp", "/products/water-pump/surface-pump-3.webp"]),
 ];
 
+export const pumpRangeProducts = pumpRange.map((item) => rangeProduct(item, { category: "Pumps", description, features: applications }));
+
 export const waterPumpInfo: ProductInfo = {
   path: "/water-pump",
   title: "Water Pump",
@@ -55,6 +58,7 @@ export const waterPumpInfo: ProductInfo = {
         "/water-pump/support/20251104_143559.jpg",
       ],
     },
+    ...rangeGroups(pumpRangeProducts),
   ],
   sections: [],
 };

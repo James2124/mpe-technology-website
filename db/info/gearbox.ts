@@ -1,4 +1,5 @@
-import { infoProduct, type ProductInfo } from "./types";
+import { infoProduct, rangeGroups, rangeProduct, type ProductInfo } from "./types";
+import { gearMotorRange } from "../catalog-range";
 
 /* Text below is taken from "Worm Gear Reducer.docx" (Gearbox folder). */
 
@@ -52,10 +53,17 @@ export const gearboxProducts = [
   gearbox("WPX", "/products/gearbox/wpx-transparent.webp"),
 ];
 
+const gearMotorDescription =
+  "A geared motor combines an electric motor with a gear reducer in one unit, lowering the output speed while increasing the output torque.";
+
+export const gearMotorRangeProducts = gearMotorRange.map((item) =>
+  rangeProduct(item, { category: "Gear Reducers", description: gearMotorDescription, features: [] }),
+);
+
 export const gearboxInfo: ProductInfo = {
   path: "/gearbox",
   title: "Worm Gear Reducer",
   description,
-  productGroups: [{ products: gearboxProducts, photos: support }],
+  productGroups: [{ products: gearboxProducts, photos: support }, ...rangeGroups(gearMotorRangeProducts)],
   sections: [],
 };

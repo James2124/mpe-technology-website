@@ -1,7 +1,13 @@
-import { acMotorProducts } from "./ac-motor-products";
+import { acMotorProducts, electricMotorProducts, nylonProducts } from "./ac-motor-products";
 import { agitatorProducts } from "./info/agitator";
 import { bearingProducts } from "./info/bearing";
 import { beltingProducts } from "./info/belting";
+import { chainRangeProducts } from "./info/roller-chain";
+import { chainSprocketRangeProducts } from "./info/chain-sprocket";
+import { conveyorSprocketRangeProducts } from "./info/conveyor-sprocket";
+import { couplingRangeProducts } from "./info/coupling";
+import { gearMotorRangeProducts } from "./info/gearbox";
+import { pumpRangeProducts } from "./info/water-pump";
 import { chainSprocketProducts } from "./info/chain-sprocket";
 import { conveyorRollerProducts } from "./info/conveyor-roller";
 import { conveyorSprocketProducts } from "./info/conveyor-sprocket";
@@ -141,5 +147,19 @@ export const catalogSeedBatches: CatalogSeedBatch[] = [
     id: "2026-12-belting-photos",
     replaceImages: { "/products/belting/belt-image.webp": "/products/belting/bando-v-belt.webp" },
     setGalleries: galleriesBySlug(beltingProducts),
+  },
+  {
+    // Products cut from the supplier catalogue pages (pumps, couplings, chains, sprockets, geared motors, electric motors, nylon parts).
+    id: "2026-12-catalog-range",
+    products: [
+      ...pumpRangeProducts,
+      ...couplingRangeProducts,
+      ...chainRangeProducts,
+      ...chainSprocketRangeProducts,
+      ...conveyorSprocketRangeProducts,
+      ...gearMotorRangeProducts,
+      ...electricMotorProducts,
+      ...nylonProducts,
+    ],
   },
 ];

@@ -132,8 +132,8 @@ export default async function Home() {
           </h2>
 
           <p>
-            Electric motors, gear reducers, pumps, bearings and power
-            transmission products from the brands we supply.
+            Metal processing, power transmission and industrial supply from
+            the brands we supply.
           </p>
         </div>
 
@@ -258,8 +258,7 @@ export default async function Home() {
                 <strong>Product specialist</strong>
 
                 <p>
-                  Electric motors, gear reducers, pumps, bearings and power
-                  transmission products.
+                  Metal processing, power transmission and industrial supply.
                 </p>
               </div>
             </li>

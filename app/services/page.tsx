@@ -36,7 +36,7 @@ const services = [
   {
     number: "04",
     title: "Product specialist",
-    copy: "Electric motors, gear reducers, pumps, bearings and power transmission products.",
+    copy: "Metal processing, power transmission and industrial supply.",
     points: ["Supply"],
   },
 ];

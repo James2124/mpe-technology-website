@@ -38,3 +38,26 @@ export function infoProduct(
 ): CreateProductInput {
   return { ...input, externalUrl: null, featured: false };
 }
+
+type RangeBase = Pick<CreateProductInput, "category" | "description" | "features">;
+
+/** Products cut from a supplier catalogue (see db/catalog-range.ts). */
+export function rangeProduct(
+  item: { name: string; subtitle: string; imagePath: string; specs?: Record<string, string> },
+  base: RangeBase,
+): CreateProductInput {
+  return infoProduct({
+    ...base,
+    name: item.name,
+    subtitle: item.subtitle,
+    specs: { Type: item.subtitle, ...item.specs },
+    imagePath: item.imagePath,
+    galleryImages: [],
+  });
+}
+
+/** One product group per catalogue section (the items' subtitle). */
+export function rangeGroups(products: CreateProductInput[]): InfoProductGroup[] {
+  const titles = [...new Set(products.map((product) => product.subtitle))];
+  return titles.map((title) => ({ title, products: products.filter((product) => product.subtitle === title), photos: [] }));
+}
