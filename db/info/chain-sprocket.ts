@@ -1,4 +1,5 @@
-import { infoProduct, type ProductInfo } from "./types";
+import { infoProduct, rangeProduct, type ProductInfo } from "./types";
+import { chainSprocketRange } from "../catalog-range";
 
 /* Text below is taken from "Chain Sprocket.docx". */
 
@@ -26,13 +27,17 @@ export const chainSprocketProducts = [
   }),
 ];
 
+export const chainSprocketRangeProducts = chainSprocketRange.map((item) =>
+  rangeProduct(item, { category: "Sprockets", description, features: advantages }),
+);
+
 export const chainSprocketInfo: ProductInfo = {
   path: "/chain-sprocket",
   title: "Chain Sprocket",
   description,
   productGroups: [
     {
-      products: chainSprocketProducts,
+      products: [...chainSprocketProducts, ...chainSprocketRangeProducts],
       photos: [
         "/chain-sprocket/support/20200620_105558.jpg",
         "/chain-sprocket/support/20200919_121502.jpg",

@@ -1,4 +1,6 @@
 import type { CreateProductInput } from "./product-store-types";
+import { electricMotorRange, nylonRange } from "./catalog-range";
+import { rangeProduct } from "./info/types";
 
 /* Text below is taken from "AC INDUCTION MOTOR Description.docx". */
 
@@ -92,5 +94,18 @@ export const acMotorProducts: CreateProductInput[] = [
     "/ac-motor/motor-exploded-view.jpg",
   ]),
 ];
+
+export const electricMotorProducts = electricMotorRange.map((item) =>
+  rangeProduct(item, { category: "Motors", description: acMotorDescription, features: acMotorUses }),
+);
+
+/* Nylon parts have no page of their own; they are listed under Products. */
+export const nylonProducts = nylonRange.map((item) =>
+  rangeProduct(item, {
+    category: "Nylon Parts",
+    description: "Engineering nylon parts supplied to order for industrial machinery.",
+    features: [],
+  }),
+);
 
 export { productSlug } from "./info/types";

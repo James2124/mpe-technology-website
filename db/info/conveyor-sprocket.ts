@@ -1,4 +1,5 @@
-import { infoProduct, type ProductInfo } from "./types";
+import { infoProduct, rangeProduct, type ProductInfo } from "./types";
+import { conveyorSprocketRange } from "../catalog-range";
 
 /* Text below is taken from "Conveyor Sprocket.docx". */
 
@@ -23,13 +24,17 @@ export const conveyorSprocketProducts = [
   }),
 ];
 
+export const conveyorSprocketRangeProducts = conveyorSprocketRange.map((item) =>
+  rangeProduct(item, { category: "Sprockets", description: [description, ...paragraphs].join(" "), features: [] }),
+);
+
 export const conveyorSprocketInfo: ProductInfo = {
   path: "/conveyor-sprocket",
   title: "Conveyor Sprocket",
   description,
   productGroups: [
     {
-      products: conveyorSprocketProducts,
+      products: [...conveyorSprocketProducts, ...conveyorSprocketRangeProducts],
       photos: [
         "/conveyor-sprocket/support/20200520_164457.jpg",
         "/conveyor-sprocket/support/20200520_164620.jpg",

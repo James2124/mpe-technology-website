@@ -1,0 +1,98 @@
+/* Products cut from the supplier catalogue pages; names follow the captions printed under each picture. */
+
+export type RangeItem = { name: string; subtitle: string; imagePath: string; specs?: Record<string, string> };
+
+export const pumpRange: RangeItem[] = [
+  { name: "QB", subtitle: "Peripheral Pump", imagePath: "/products/water-pump/qb.webp" },
+  { name: "WZB", subtitle: "Self-Priming Peripheral Pump", imagePath: "/products/water-pump/wzb.webp" },
+  { name: "PW", subtitle: "Automatic Self-Priming Peripheral Pump", imagePath: "/products/water-pump/pw.webp" },
+  { name: "PW-F", subtitle: "Automatic Self-Priming Peripheral Pump", imagePath: "/products/water-pump/pw-f.webp" },
+  { name: "PZ", subtitle: "Automatic Self-Priming Peripheral Pump", imagePath: "/products/water-pump/pz.webp" },
+  { name: "CPm", subtitle: "Centrifugal Pump", imagePath: "/products/water-pump/cpm.webp" },
+  { name: "SHF(m)", subtitle: "Centrifugal Pump", imagePath: "/products/water-pump/shf-m.webp" },
+  { name: "2SGP(m)", subtitle: "Centrifugal Pump", imagePath: "/products/water-pump/2sgp-m.webp" },
+  { name: "PUM", subtitle: "Centrifugal Pump", imagePath: "/products/water-pump/pum.webp" },
+  { name: "SGT", subtitle: "Centrifugal Pump", imagePath: "/products/water-pump/sgt.webp" },
+  { name: "PXm", subtitle: "Centrifugal Pump", imagePath: "/products/water-pump/pxm.webp" },
+  { name: "PRm", subtitle: "Centrifugal Pump", imagePath: "/products/water-pump/prm.webp" },
+  { name: "KSW", subtitle: "Centrifugal Pump", imagePath: "/products/water-pump/ksw.webp" },
+  { name: "CA", subtitle: "Centrifugal Pump", imagePath: "/products/water-pump/ca.webp" },
+  { name: "JET", subtitle: "Self-Priming JET Pump", imagePath: "/products/water-pump/jet.webp" },
+  { name: "SGJW", subtitle: "Self-Priming JET Pump", imagePath: "/products/water-pump/sgjw.webp" },
+  { name: "JET-G1", subtitle: "Self-Priming JET Pump", imagePath: "/products/water-pump/jet-g1.webp" },
+  { name: "PJ750M", subtitle: "Self-Priming JET Pump", imagePath: "/products/water-pump/pj750m.webp" },
+  { name: "SGJW-S", subtitle: "Self-Priming JET Pump", imagePath: "/products/water-pump/sgjw-s.webp" },
+  { name: "QDX-L", subtitle: "Submersible Pump & Sewage Pump", imagePath: "/products/water-pump/qdx-l.webp" },
+  { name: "QDX-K3", subtitle: "Submersible Pump & Sewage Pump", imagePath: "/products/water-pump/qdx-k3.webp" },
+  { name: "QDX-T", subtitle: "Submersible Pump & Sewage Pump", imagePath: "/products/water-pump/qdx-t.webp" },
+  { name: "QD", subtitle: "Submersible Pump & Sewage Pump", imagePath: "/products/water-pump/qd.webp" },
+  { name: "Q(D)Y-K2", subtitle: "Submersible Pump & Sewage Pump", imagePath: "/products/water-pump/q-d-y-k2.webp" },
+  { name: "QY", subtitle: "Submersible Pump & Sewage Pump", imagePath: "/products/water-pump/qy.webp" },
+  { name: "WVSD", subtitle: "Submersible Pump & Sewage Pump", imagePath: "/products/water-pump/wvsd.webp" },
+  { name: "WQK", subtitle: "Submersible Pump & Sewage Pump", imagePath: "/products/water-pump/wqk.webp" },
+  { name: "WQ(D)-L1", subtitle: "Submersible Pump & Sewage Pump", imagePath: "/products/water-pump/wq-d-l1.webp" },
+  { name: "WQD", subtitle: "Submersible Pump & Sewage Pump", imagePath: "/products/water-pump/wqd.webp" },
+  { name: "WQ", subtitle: "Submersible Pump & Sewage Pump", imagePath: "/products/water-pump/wq.webp" },
+  { name: "WQ-QG", subtitle: "Submersible Pump & Sewage Pump", imagePath: "/products/water-pump/wq-qg.webp" },
+  { name: "BL/BLT", subtitle: "Stainless Steel Multi-Stage Centrifugal Pump", imagePath: "/products/water-pump/bl-blt.webp" },
+  { name: "BW/BWJ", subtitle: "Stainless Steel Multi-Stage Centrifugal Pump", imagePath: "/products/water-pump/bw-bwj.webp" },
+  { name: "BWI", subtitle: "Stainless Steel Multi-Stage Centrifugal Pump", imagePath: "/products/water-pump/bwi.webp" },
+  { name: "BWE/BLE", subtitle: "Stainless Steel Multi-Stage Centrifugal Pump", imagePath: "/products/water-pump/bwe-ble.webp" },
+  { name: "Back Pull-out End Suction Centrifugal Pump", subtitle: "End Suction Centrifugal Pump", imagePath: "/products/water-pump/back-pull-out-end-suction-centrifugal-pump.webp" },
+];
+
+export const chainRange: RangeItem[] = [
+  { name: "TEX-SUPER Conveyor Chain", subtitle: "Conveyor Chain", imagePath: "/products/roller-chain/tex-super-conveyor-chain.webp" },
+  { name: "TEX-SUPER Cranked Link Chain", subtitle: "Cranked Link Chain", imagePath: "/products/roller-chain/tex-super-cranked-link-chain.webp" },
+  { name: "DID Roller Chain", subtitle: "Roller Chain, made in Japan", imagePath: "/products/roller-chain/did-roller-chain.webp", specs: {"Origin": "Japan"} },
+  { name: "TEX Roller Chain", subtitle: "Roller Chain", imagePath: "/products/roller-chain/tex-roller-chain.webp" },
+];
+
+export const conveyorSprocketRange: RangeItem[] = [
+  { name: "TEX Conveyor Sprocket", subtitle: "Conveyor Sprocket", imagePath: "/products/conveyor-sprocket/tex-conveyor-sprocket.webp" },
+];
+
+export const chainSprocketRange: RangeItem[] = [
+  { name: "TEX Transmission Sprocket", subtitle: "Transmission Sprocket", imagePath: "/products/chain-sprocket/tex-transmission-sprocket.webp" },
+];
+
+export const nylonRange: RangeItem[] = [
+  { name: "NYLOIL Oil Filled Nylon", subtitle: "Oil Filled Nylon", imagePath: "/products/nylon/nyloil-oil-filled-nylon.webp" },
+  { name: "NYCAST XHA Bush for Bogie Wheel", subtitle: "Bush for Bogie Wheel", imagePath: "/products/nylon/nycast-xha-bush-for-bogie-wheel.webp" },
+  { name: "NYLOIL Desander Cone / Hanger Bearing", subtitle: "Desander Cone / Hanger Bearing", imagePath: "/products/nylon/nyloil-desander-cone-hanger-bearing.webp" },
+];
+
+export const couplingRange: RangeItem[] = [
+  { name: "Flexible Coupling", subtitle: "Coupling", imagePath: "/products/coupling/flexible-coupling.webp" },
+  { name: "Lovejoy Coupling", subtitle: "Coupling", imagePath: "/products/coupling/lovejoy-coupling.webp" },
+  { name: "Lovejoy S-Flex Coupling", subtitle: "Coupling", imagePath: "/products/coupling/lovejoy-s-flex-coupling.webp" },
+  { name: "Lovejoy Centaflex Coupling", subtitle: "Coupling", imagePath: "/products/coupling/lovejoy-centaflex-coupling.webp" },
+  { name: "Guardian Coupling", subtitle: "Coupling", imagePath: "/products/coupling/guardian-coupling.webp" },
+  { name: "NM Coupling", subtitle: "Coupling", imagePath: "/products/coupling/nm-coupling.webp" },
+  { name: "MH Coupling", subtitle: "Coupling", imagePath: "/products/coupling/mh-coupling.webp" },
+  { name: "Miniature Coupling", subtitle: "Coupling", imagePath: "/products/coupling/miniature-coupling.webp" },
+  { name: "Powerlock", subtitle: "Coupling", imagePath: "/products/coupling/powerlock.webp" },
+  { name: "Universal Joint", subtitle: "Coupling", imagePath: "/products/coupling/universal-joint.webp" },
+];
+
+export const gearMotorRange: RangeItem[] = [
+  { name: "GS Helical-Worm Geared Motor", subtitle: "GS Series Helical-Worm Geared Motor", imagePath: "/products/gearbox/gs-helical-worm-geared-motor.webp", specs: {"Model": "GS.."} },
+  { name: "GSAF Helical-Worm Geared Motor", subtitle: "GS Series Helical-Worm Geared Motor", imagePath: "/products/gearbox/gsaf-helical-worm-geared-motor.webp", specs: {"Model": "GSAF.."} },
+  { name: "GSA/T Helical-Worm Geared Motor", subtitle: "GS Series Helical-Worm Geared Motor", imagePath: "/products/gearbox/gsa-t-helical-worm-geared-motor.webp", specs: {"Model": "GSA/T.."} },
+  { name: "Helical Inline Geared Motors", subtitle: "Gear Motor", imagePath: "/products/gearbox/helical-inline-geared-motors.webp", specs: {"Performance": "0.12 ~ 160kW", "Torque Range": "10 ~ 26,000 Nm"} },
+  { name: "Helical Bevel Geared Motors", subtitle: "Gear Motor", imagePath: "/products/gearbox/helical-bevel-geared-motors.webp", specs: {"Performance": "0.12 ~ 200kW", "Torque Range": "180 ~ 50,000 Nm"} },
+  { name: "Parallel Shaft Geared Motors", subtitle: "Gear Motor", imagePath: "/products/gearbox/parallel-shaft-geared-motors.webp", specs: {"Performance": "0.12 ~ 200kW", "Torque Range": "110 ~ 100,000 Nm"} },
+  { name: "Helical Gear With IEC Adaptor", subtitle: "Gear Motor", imagePath: "/products/gearbox/helical-gear-with-iec-adaptor.webp" },
+  { name: "NMRV Worm Gear", subtitle: "Gear Motor", imagePath: "/products/gearbox/nmrv-worm-gear.webp" },
+  { name: "Worm Gear", subtitle: "Gear Motor", imagePath: "/products/gearbox/worm-gear.webp" },
+  { name: "Small Gear Motor", subtitle: "Gear Motor", imagePath: "/products/gearbox/small-gear-motor.webp" },
+];
+
+export const electricMotorRange: RangeItem[] = [
+  { name: "Aluminum Casing IE1/IE2/IE3 Low Voltage Squirrel Cage Induction Motor", subtitle: "Electric Motor", imagePath: "/products/ac-motor/aluminum-casing-ie1-ie2-ie3-low-voltage-squirrel-cage-induction-motor.webp", specs: {"Power": "0.18kW ~ 11kW"} },
+  { name: "Cast Iron IE1/IE2/IE3 Low Voltage Squirrel Cage Induction Motor", subtitle: "Electric Motor", imagePath: "/products/ac-motor/cast-iron-ie1-ie2-ie3-low-voltage-squirrel-cage-induction-motor.webp", specs: {"Power": "0.18kW ~ 375kW"} },
+  { name: "IE1/IE2/IE3 Low Voltage Flameproof Motor", subtitle: "Electric Motor", imagePath: "/products/ac-motor/ie1-ie2-ie3-low-voltage-flameproof-motor.webp", specs: {"Certification": "IECEx/ATEX Ex d IIB T4"} },
+  { name: "Low Voltage Single-Speed / Multi-Speed Smoke Spill Fan Motor", subtitle: "Electric Motor", imagePath: "/products/ac-motor/low-voltage-single-speed-multi-speed-smoke-spill-fan-motor.webp" },
+  { name: "Low Voltage DC Brake Motor", subtitle: "Electric Motor", imagePath: "/products/ac-motor/low-voltage-dc-brake-motor.webp", specs: {"Power": "0.37kW ~ 75kW"} },
+  { name: "Low Voltage Long Shaft Cooling Tower Fan Motor", subtitle: "Electric Motor", imagePath: "/products/ac-motor/low-voltage-long-shaft-cooling-tower-fan-motor.webp" },
+];
