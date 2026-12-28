@@ -255,7 +255,37 @@ export const catalogSeedBatches: CatalogSeedBatch[] = [
       "/products/gearbox/nmrv-worm-gear.webp": "/products/gearbox/nmrv-worm-gear-v2.webp",
       "/products/gearbox/parallel-shaft-geared-motors.webp": "/products/gearbox/parallel-shaft-geared-motors-v2.webp",
     },
+  },  {
+    // AI-sharpened (Real-ESRGAN) versions of the products with no official photo online.
+    id: "2026-12-sharpened-photos",
+    replaceImages: {
+      "/products/water-pump/back-pull-out-end-suction-centrifugal-pump.webp": "/products/water-pump/back-pull-out-end-suction-centrifugal-pump-v2.webp",
+      "/products/roller-chain/tex-super-conveyor-chain.webp": "/products/roller-chain/tex-super-conveyor-chain-v2.webp",
+      "/products/roller-chain/tex-super-cranked-link-chain.webp": "/products/roller-chain/tex-super-cranked-link-chain-v2.webp",
+      "/products/roller-chain/did-roller-chain.webp": "/products/roller-chain/did-roller-chain-v2.webp",
+      "/products/roller-chain/tex-roller-chain.webp": "/products/roller-chain/tex-roller-chain-v2.webp",
+      "/products/conveyor-sprocket/tex-conveyor-sprocket.webp": "/products/conveyor-sprocket/tex-conveyor-sprocket-v2.webp",
+      "/products/chain-sprocket/tex-transmission-sprocket.webp": "/products/chain-sprocket/tex-transmission-sprocket-v2.webp",
+      "/products/nylon/nyloil-oil-filled-nylon.webp": "/products/nylon/nyloil-oil-filled-nylon-v2.webp",
+      "/products/nylon/nycast-xha-bush-for-bogie-wheel.webp": "/products/nylon/nycast-xha-bush-for-bogie-wheel-v2.webp",
+      "/products/nylon/nyloil-desander-cone-hanger-bearing.webp": "/products/nylon/nyloil-desander-cone-hanger-bearing-v2.webp",
+      "/products/coupling/flexible-coupling.webp": "/products/coupling/flexible-coupling-v2.webp",
+      "/products/coupling/lovejoy-centaflex-coupling.webp": "/products/coupling/lovejoy-centaflex-coupling-v2.webp",
+      "/products/coupling/guardian-coupling.webp": "/products/coupling/guardian-coupling-v2.webp",
+      "/products/coupling/nm-coupling.webp": "/products/coupling/nm-coupling-v2.webp",
+      "/products/coupling/mh-coupling.webp": "/products/coupling/mh-coupling-v2.webp",
+      "/products/coupling/miniature-coupling.webp": "/products/coupling/miniature-coupling-v2.webp",
+      "/products/coupling/powerlock.webp": "/products/coupling/powerlock-v2.webp",
+      "/products/gearbox/gs-helical-worm-geared-motor.webp": "/products/gearbox/gs-helical-worm-geared-motor-v2.webp",
+      "/products/gearbox/gsaf-helical-worm-geared-motor.webp": "/products/gearbox/gsaf-helical-worm-geared-motor-v2.webp",
+      "/products/gearbox/gsa-t-helical-worm-geared-motor.webp": "/products/gearbox/gsa-t-helical-worm-geared-motor-v2.webp",
+      "/products/gearbox/worm-gear.webp": "/products/gearbox/worm-gear-v2.webp",
+      "/products/gearbox/small-gear-motor.webp": "/products/gearbox/small-gear-motor-v2.webp",
+      "/products/ac-motor/ie1-ie2-ie3-low-voltage-flameproof-motor.webp": "/products/ac-motor/ie1-ie2-ie3-low-voltage-flameproof-motor-v2.webp",
+      "/products/ac-motor/low-voltage-long-shaft-cooling-tower-fan-motor.webp": "/products/ac-motor/low-voltage-long-shaft-cooling-tower-fan-motor-v2.webp",
+    },
   },
+
 
 
 ];
