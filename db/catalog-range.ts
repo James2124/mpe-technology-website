@@ -64,8 +64,8 @@ export const nylonRange: RangeItem[] = [
 
 export const couplingRange: RangeItem[] = [
   { name: "Flexible Coupling", subtitle: "Coupling", imagePath: "/products/coupling/flexible-coupling-v2.webp" },
-  { name: "Lovejoy Coupling", subtitle: "Coupling", imagePath: "/products/coupling/lovejoy-coupling-hd.webp" },
-  { name: "Lovejoy S-Flex Coupling", subtitle: "Coupling", imagePath: "/products/coupling/lovejoy-s-flex-coupling-hd.webp" },
+  { name: "Lovejoy Coupling", subtitle: "Coupling", imagePath: "/products/coupling/lovejoy-coupling-hd-sharp.webp" },
+  { name: "Lovejoy S-Flex Coupling", subtitle: "Coupling", imagePath: "/products/coupling/lovejoy-s-flex-coupling-hd-sharp.webp" },
   { name: "Lovejoy Centaflex Coupling", subtitle: "Coupling", imagePath: "/products/coupling/lovejoy-centaflex-coupling-v3.webp" },
   { name: "Guardian Coupling", subtitle: "Coupling", imagePath: "/products/coupling/guardian-coupling-v3.webp" },
   { name: "NM Coupling", subtitle: "Coupling", imagePath: "/products/coupling/nm-coupling-v2.webp" },
@@ -81,9 +81,9 @@ export const gearMotorRange: RangeItem[] = [
   { name: "A/T Helical-Worm Geared Motor", subtitle: "Helical-Worm Geared Motor", imagePath: "/products/gearbox/gsa-t-helical-worm-geared-motor-v2.webp", specs: {"Model": "A/T.."} },
   { name: "Helical Inline Geared Motors", subtitle: "Gear Motor", imagePath: "/products/gearbox/helical-inline-geared-motors-v2.webp", specs: {"Performance": "0.12 ~ 160kW", "Torque Range": "10 ~ 26,000 Nm"} },
   { name: "Helical Bevel Geared Motors", subtitle: "Gear Motor", imagePath: "/products/gearbox/helical-bevel-geared-motors-v2.webp", specs: {"Performance": "0.12 ~ 200kW", "Torque Range": "180 ~ 50,000 Nm"} },
-  { name: "Parallel Shaft Geared Motors", subtitle: "Gear Motor", imagePath: "/products/gearbox/parallel-shaft-geared-motors-v2.webp", specs: {"Performance": "0.12 ~ 200kW", "Torque Range": "110 ~ 100,000 Nm"} },
+  { name: "Parallel Shaft Geared Motors", subtitle: "Gear Motor", imagePath: "/products/gearbox/parallel-shaft-geared-motors-v2-sharp.webp", specs: {"Performance": "0.12 ~ 200kW", "Torque Range": "110 ~ 100,000 Nm"} },
   { name: "Helical Gear With IEC Adaptor", subtitle: "Gear Motor", imagePath: "/products/gearbox/helical-gear-with-iec-adaptor-v2.webp" },
-  { name: "NMRV Worm Gear", subtitle: "Gear Motor", imagePath: "/products/gearbox/nmrv-worm-gear-v2.webp" },
+  { name: "NMRV Worm Gear", subtitle: "Gear Motor", imagePath: "/products/gearbox/nmrv-worm-gear-v2-sharp.webp" },
   { name: "Worm Gear", subtitle: "Gear Motor", imagePath: "/products/gearbox/worm-gear-v2.webp" },
   { name: "Small Gear Motor", subtitle: "Gear Motor", imagePath: "/products/gearbox/small-gear-motor-v2.webp" },
 ];
@@ -92,7 +92,7 @@ export const electricMotorRange: RangeItem[] = [
   { name: "Aluminum Casing IE1/IE2/IE3 Low Voltage Squirrel Cage Induction Motor", subtitle: "Electric Motor", imagePath: "/products/ac-motor/aluminum-casing-ie1-ie2-ie3-low-voltage-squirrel-cage-induction-motor-v2.webp", specs: {"Power": "0.18kW ~ 11kW"} },
   { name: "Cast Iron IE1/IE2/IE3 Low Voltage Squirrel Cage Induction Motor", subtitle: "Electric Motor", imagePath: "/products/ac-motor/cast-iron-ie1-ie2-ie3-low-voltage-squirrel-cage-induction-motor-v2.webp", specs: {"Power": "0.18kW ~ 375kW"} },
   { name: "IE1/IE2/IE3 Low Voltage Flameproof Motor", subtitle: "Electric Motor", imagePath: "/products/ac-motor/ie1-ie2-ie3-low-voltage-flameproof-motor-v2.webp", specs: {"Certification": "IECEx/ATEX Ex d IIB T4"} },
-  { name: "Low Voltage Single-Speed / Multi-Speed Smoke Spill Fan Motor", subtitle: "Electric Motor", imagePath: "/products/ac-motor/low-voltage-single-speed-multi-speed-smoke-spill-fan-motor-v2.webp" },
-  { name: "Low Voltage DC Brake Motor", subtitle: "Electric Motor", imagePath: "/products/ac-motor/low-voltage-dc-brake-motor-v2.webp", specs: {"Power": "0.37kW ~ 75kW"} },
+  { name: "Low Voltage Single-Speed / Multi-Speed Smoke Spill Fan Motor", subtitle: "Electric Motor", imagePath: "/products/ac-motor/low-voltage-single-speed-multi-speed-smoke-spill-fan-motor-v2-sharp.webp" },
+  { name: "Low Voltage DC Brake Motor", subtitle: "Electric Motor", imagePath: "/products/ac-motor/low-voltage-dc-brake-motor-v2-sharp.webp", specs: {"Power": "0.37kW ~ 75kW"} },
   { name: "Low Voltage Long Shaft Cooling Tower Fan Motor", subtitle: "Electric Motor", imagePath: "/products/ac-motor/low-voltage-long-shaft-cooling-tower-fan-motor-v2.webp" },
 ];
